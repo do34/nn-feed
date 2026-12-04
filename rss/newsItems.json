@@ -1,392 +1,87 @@
 {
-  "flash_698895": {
-    "description": "Board of Peace envoy Nickolay Mladenov welcomes Israel's approval of the initial deployment of an international force in Gaza, calling it a critical step.",
-    "link": "/news/437416",
-    "date": "Nov 30, 2026"
-  },
-  "flash_698894": {
-    "description": "Spanish PM Pedro Sánchez conceded defeat to Alberto Núñez Feijóo as the People’s Party and Vox secured a parliamentary majority in Spain’s election.",
-    "link": "/news/437404",
-    "date": "Nov 30, 2026"
-  },
-  "flash_698893": {
-    "description": "The Tanya compacts four millennia of Jewish wisdom to answer the great personal and existential questions of life. It has revolutionized the way we think about G -d the human soul, the world and our place in it.",
-    "link": "/news/437415",
-    "date": "Nov 29, 2026"
-  },
-  "flash_698891": {
-    "description": "Amit Segal notes that Eisenkot's team held talks with the haredim for a month despite major differences, but ruled out further progress after a one-hour meeting with Netanyahu.",
-    "link": "/news/437414",
-    "date": "Nov 29, 2026"
-  },
-  "flash_698889": {
-    "description": "In the wake of the bombshell development at the Jerusalem District Court, Oded Menashe issued a mea culpa for having been influenced by the decade-long campaign against the prime minister. Opinion",
-    "link": "/news/437413",
-    "date": "Nov 29, 2026"
-  },
-  "flash_698887": {
-    "description": "Shortages in Jordan stem from a tripled population, refugees and mismanagement, not from Israel. Opinion.",
-    "link": "/news/437411",
-    "date": "Nov 29, 2026"
-  },
-  "flash_698885": {
-    "description": "Spain’s Interior Ministry reported that turnout had surpassed 78%, compared with a final turnout of 66% in 2023. It was the highest turnout in a Spanish general election since the late 1970s.",
-    "link": "/news/437404",
-    "date": "Nov 29, 2026"
-  },
-  "flash_698883": {
-    "description": "Saudi coalition intercepts Houthi drone, three cruise missiles",
+  "flash_699398": {
+    "description": "Deni Avdija and the Portland Trail Blazers defeated the Utah Jazz 118-109 at home, improving their NBA season record to 15-7.\n\nAvdija finished with 27 points, 10 assists, and eight rebounds. Portland will face the Memphis Grizzlies on Saturday night in the NBA Cup quarterfinals.",
     "link": "/flashes",
-    "date": "Nov 29, 2026"
+    "date": "Dec 4, 2026"
   },
-  "flash_698881": {
-    "description": "The prosecution of Sami al-Arian in Florida shows why investigators looking into alleged synagogue plots in Europe should follow the money across borders.",
-    "link": "/news/437408",
-    "date": "Nov 29, 2026"
+  "flash_699397": {
+    "description": "“Suicidal empathy\" has been defined as an excessive, misdirected, or unchecked empathy for the enemy that overrides rational decision-making, self-preservation, and long-term societal survival. Opinion.",
+    "link": "/news/437836",
+    "date": "Dec 4, 2026"
   },
-  "flash_698879": {
-    "description": "During a conversation between Prime Minister Benjamin Netanyahu and National Security Minister Itamar Ben-Gvir, it was agreed that the Israel Police Commissioner would not serve as an official representative of the State of Israel at the Interpol conference.\n\nHowever, Ben-Gvir will allow other police representatives to address the conference and represent Israel.",
+  "flash_699395": {
+    "description": "We have not betrayed our mission: Yehudah, Tamar & a Hanukkah Drama.",
+    "link": "/news/437834",
+    "date": "Dec 4, 2026"
+  },
+  "flash_699393": {
+    "description": "Even if He must break His own rules, if I light the flame, the spiritual beacon, He will come to find me.",
+    "link": "/news/437833",
+    "date": "Dec 4, 2026"
+  },
+  "flash_699391": {
+    "description": "Hold off on the \"settler\" condemnation until there is proof. Since when does condemning a crime require us to assign guilt before establishing who committed it? Opinion.",
+    "link": "/news/437831",
+    "date": "Dec 4, 2026"
+  },
+  "flash_699389": {
+    "description": "New NYPD figures reveal that Jews were targeted in 45.5% of confirmed hate crimes in November and nearly 52% of all such incidents so far this year.",
+    "link": "/news/437829",
+    "date": "Dec 4, 2026"
+  },
+  "flash_699387": {
+    "description": "Jay Shapiro condemns France’s response to antisemitism and violent unrest, highlights growing hostility toward Jewish academics in Britain, and examines American public opinion as concerns mount over Israel’s international standing.",
+    "link": "/news/437823",
+    "date": "Dec 4, 2026"
+  },
+  "flash_699385": {
+    "description": "Trump rejects a Washington Post report that he is considering replacing Defense Secretary Pete Hegseth, expressing strong support for the Pentagon chief.",
+    "link": "/news/437826",
+    "date": "Dec 4, 2026"
+  },
+  "flash_699383": {
+    "description": "The two Messiahs in Parashat Vayeshev.",
+    "link": "/news/437821",
+    "date": "Dec 4, 2026"
+  },
+  "flash_699381": {
+    "description": "Degel HaTorah is planning a meeting between Rabbi Dov Lando and Rabbi Yitzhak Yosef to secure Shas' support for joining an Eisenkot-led government and the military draft framework.",
+    "link": "/news/437824",
+    "date": "Dec 4, 2026"
+  },
+  "flash_699379": {
+    "description": "With three days remaining before Eisenkot's mandate expires, quotes published by Channel 12 News reveal divisions within his faction over a unity or minority government.",
+    "link": "/news/437822",
+    "date": "Dec 4, 2026"
+  },
+  "flash_699377": {
+    "description": "MKs from the Together party are weighing their political future and holding negotiations with the Yashar party, exploring the possibility of joining it or forming an independent faction, Channel 12 News reported.\n\nThe move comes after the MKs announced that they were parting ways with their party chairman, Naftali Bennett.",
     "link": "/flashes",
-    "date": "Nov 29, 2026"
-  },
-  "flash_698877": {
-    "description": "Israel’s Security Cabinet decided Sunday evening to allow the International Stabilization Force (ISF) to enter Gaza on a pilot deployment with a single mission: to disarm Hamas, an Israeli diplomatic source said.\n\n“No reconstruction will begin in Gaza until Hamas is disarmed and the entire Strip is demilitarized,\" the source said. The source accused Hamas of violating the agreements and exploiting civilians’ hardship to strengthen its rule, calling the terrorist organization “the only obstacle to progress in Gaza.\" Israel is working to address civilian needs, including sanitation and preparations for winter, the source added.\n\nThe source thanked US President Donald Trump for his efforts to strengthen Israel’s security and build a better future for the region, and the Board of Peace for its work to put that vision into practice. Israel will continue to work with both on Gaza, the source said.",
-    "link": "/flashes",
-    "date": "Nov 29, 2026"
-  },
-  "flash_698876": {
-    "description": "Simcha Cohen, a survivor of the Ambash cult, recounts years of abuse, the fight for her daughter and the long road to freedom in a harrowing interview at the Arutz Sheva studio.",
-    "link": "/news/437405",
-    "date": "Nov 29, 2026"
-  },
-  "flash_698874": {
-    "description": "The Otzma Yehudit faction chairman is seeking an inquiry into law enforcement authorities' handling of the Netanyahu cases, saying it should examine whether decisions were based on improper considerations.",
-    "link": "/news/437403",
-    "date": "Nov 29, 2026"
-  },
-  "flash_698872": {
-    "description": "The IDF's Gaza Division informed residents of communities near the Gaza Strip that, due to military operations in Gaza, louder-than-usual explosions will be heard throughout the night.",
-    "link": "/flashes",
-    "date": "Nov 29, 2026"
-  },
-  "flash_698870": {
-    "description": "Arab reports: Two killed in Israeli airstrike in western Gaza City",
-    "link": "/flashes",
-    "date": "Nov 29, 2026"
-  },
-  "flash_698868": {
-    "description": "A worker was fatally injured by apiece of heavy machinery at a Be'er Shea factory this evening. MDA teams pronounced him ded at the scene.",
-    "link": "/news/437400",
-    "date": "Nov 29, 2026"
-  },
-  "flash_698866": {
-    "description": "Yair Golan is currently meeting with Gadi Eisenkot in Herzliya as part of ongoing negotiations to form a minority government.",
-    "link": "/flashes",
-    "date": "Nov 29, 2026"
-  },
-  "flash_698907": {
-    "description": "Toronto police shut down a suspected Masar Badil conference and arrest attendees, drawing praise from Jewish groups following Canada's terrorist designation.",
-    "link": "/news/437424",
-    "date": "Nov 30, 2026"
-  },
-  "flash_698906": {
-    "description": "US Ambassador Mike Huckabee blasts NBC for broadcasting a misleading anti-Israel advertisement that the network has since decided to pull following backlash.",
-    "link": "/news/437423",
-    "date": "Nov 30, 2026"
-  },
-  "flash_698904": {
-    "description": "Yemen's Houthis demand a comprehensive ceasefire, the reopening of airports and seaports, and renewed oil exports as fighting with Saudi Arabia escalates.",
-    "link": "/news/437421",
-    "date": "Nov 30, 2026"
-  },
-  "flash_698902": {
-    "description": "With vote counting completed in Spain's parliamentary election, the conservative People's Party, led by Alberto Núñez Feijóo, secured 132 seats, compared to 116 for the Socialist Party led by outgoing Prime Minister Pedro Sánchez.\n\nThe right-wing Vox party, led by Santiago Abascal, won 52 seats, an increase of 19 compared to the previous election. Together with the two seats won by the joint conservative list in the Navarra region, the right-wing bloc holds 186 of the parliament's 350 seats.",
-    "link": "/news/437404",
-    "date": "Nov 30, 2026"
-  },
-  "flash_698901": {
-    "description": "Three days before Nave Habshoosh fell in Lebanon, his mother, Einav, made him one final promise: He would have a little sister. She fulfilled that promise after his death.",
-    "link": "/news/437419",
-    "date": "Nov 30, 2026"
-  },
-  "flash_698899": {
-    "description": "Trump brushes off reports that Iran accessed Starlink during the war, while SpaceX categorically denies the allegations and demands a retraction.",
-    "link": "/news/437418",
-    "date": "Nov 30, 2026"
-  },
-  "flash_698897": {
-    "description": "Gideon Sa'ar expresses hope for restoring Israel-Spain relations following the right-wing election victory, as Trump welcomes Pedro Sánchez's defeat.",
-    "link": "/news/437417",
-    "date": "Nov 30, 2026"
-  },
-  "flash_698892": {
-    "description": "With 87.9% of the vote counted, Spain's People’s Party and Vox hold a combined 185 seats in the provisional results, comfortably exceeding the threshold required to form a government.",
-    "link": "/news/437404",
-    "date": "Nov 29, 2026"
-  },
-  "flash_698890": {
-    "description": "With 82.6% of the vote counted in Spain, the People’s Party and Vox are on course for a combined 184 seats.",
-    "link": "/news/437404",
-    "date": "Nov 29, 2026"
-  },
-  "flash_698886": {
-    "description": "A British social media influencer was invited to the British prime minister's residence despite previously posting a photo of Hitler alongside a photo of Netanyahu.",
-    "link": "/news/437410",
-    "date": "Nov 29, 2026"
-  },
-  "flash_698884": {
-    "description": "Israel approved a pilot deployment of an international stabilization force in Gaza, but made clear that reconstruction would not begin before the territory is demilitarized.",
-    "link": "/news/437409",
-    "date": "Nov 29, 2026"
-  },
-  "flash_698880": {
-    "description": "Sources close to the prime minister clarify that he will not agree to a conviction in any of the cases against him, even after representatives of the prosecution and defense agreed to Herzog's initiative.",
-    "link": "/news/437407",
-    "date": "Nov 29, 2026"
-  },
-  "flash_698878": {
-    "description": "Azerbaijan Airlines' security department ordered an Israel-bound plane to turn back and change crews after being alerted to the presence of a crew member from Tunis.",
-    "link": "/news/437406",
-    "date": "Nov 29, 2026"
-  },
-  "flash_698969": {
-    "description": "During the reading of the indictment against the terrorist who murdered Netanel Shakron, Minister Ben Gvir addressed the defendant's brother and vowed to see the terrorist hung.",
-    "link": "/news/437477",
-    "date": "Nov 30, 2026"
-  },
-  "flash_698968": {
-    "description": "An Aqraba resident in his 40s was arrested on suspicion of committing an indecent act against an underage shepherd in grazing areas near Gitit.",
-    "link": "/news/437476",
-    "date": "Nov 30, 2026"
-  },
-  "flash_698966": {
-    "description": "Yemeni Armed Forces report 705 strikes on Houthis in past few hours",
-    "link": "/flashes",
-    "date": "Nov 30, 2026"
-  },
-  "flash_698964": {
-    "description": "Yashar party chairman Gadi Eisenkot addressed his decision not to form a national unity government: \"Even after nearly three weeks of negotiations, the Likud's proposal is to give up on a state commission of inquiry, abandon a conscription law that would strengthen the IDF, leave Ben-Gvir and the extremists in positions of power, and complete the judicial overhaul in its entirety, all without agreed timelines or guarantees. That is not unity.\"\n\nHe added: \"I expect those who consider themselves part of the parties of change and reform to rise to the occasion and demonstrate responsibility. There is no time for political games or arm-twisting. The coming days will be a test for those whom the public elected to bring change and reform to Israel.\"",
-    "link": "/flashes",
-    "date": "Nov 30, 2026"
-  },
-  "flash_698963": {
-    "description": "Religious Zionist Party chairman and Finance Minister Bezalel Smotrich sharply criticized Channel 12 News over its interview with Mansour Abbas, accusing the network of attempting to legitimize a political partnership with him.\n\nAccording to Smotrich, Abbas did not state during the interview that Hamas is a terrorist organization, and he and his associates repeatedly refuse to acknowledge it as such.\n\nSmotrich further alleged that Abbas and his colleagues reject Israel's existence as a Jewish state and support terrorism. He said that anyone who joins a coalition with Abbas will have to explain to the public \"why they preferred the hand of the Muslim Brotherhood over the brotherly hand extended in unity.\"",
-    "link": "/flashes",
-    "date": "Nov 30, 2026"
-  },
-  "flash_698961": {
-    "description": "Reports of six injured from strikes on Khan Yunis",
-    "link": "/flashes",
-    "date": "Nov 30, 2026"
-  },
-  "flash_698959": {
-    "description": "Jerusalem Municipality worked to find an alternative building for the Shirel Ulpana after parents complained of severe infrastructure issues at their old building.",
-    "link": "/news/437471",
-    "date": "Nov 30, 2026"
-  },
-  "flash_698957": {
-    "description": "Iran calls confiscated US equipment \"lawful spoils\" while declining to confirm whether its military used Starlink to support attacks on US bases.",
-    "link": "/news/437469",
-    "date": "Nov 30, 2026"
-  },
-  "flash_698955": {
-    "description": "Knesset Speaker MK Matan Kahana met today (Monday) with US Ambassador to Israel Mike Huckabee in his office at the Knesset.\n\nFollowing the meeting, Kahana said: \"I consider strengthening relations with the United States and deepening ties with the US Congress a top priority.\"\n\n\"I thanked Ambassador Huckabee for his steadfast friendship and for standing alongside Israel and the Jewish people. His love for Israel is rooted in deep faith and a recognition of the importance of the alliance between our two peoples.\"\n\nKahana and Huckabee Photo: Noam Moskowitz-Knesset Spokesperson",
-    "link": "/flashes",
-    "date": "Nov 30, 2026"
-  },
-  "flash_698954": {
-    "description": "A narrow coalition or minority government led by Gadi Eisenkot deeply concerns Maj. Gen. (res.) Uzi Dayan, who warns of implications far beyond security concerns.",
-    "link": "/news/437467",
-    "date": "Nov 30, 2026"
-  },
-  "flash_698953": {
-    "description": "The ruling upholds restrictions on public employees, including public school teachers, who are required to refrain from wearing religious symbols such as kippahs or hijabs.",
-    "link": "/news/437466",
-    "date": "Nov 30, 2026"
-  },
-  "flash_698952": {
-    "description": "Legal experts warn that the ICJ's broader approach to establishing genocidal intent in Myanmar could complicate Israel's defense against South Africa.",
-    "link": "/news/437465",
-    "date": "Nov 30, 2026"
-  },
-  "flash_698950": {
-    "description": "Pakistani troops head to Saudi Arabia to bolster its defenses following talks between Islamabad, Riyadh, and Ankara on joint defense commitments.",
-    "link": "/news/437461",
-    "date": "Nov 30, 2026"
-  },
-  "flash_698948": {
-    "description": "Combat veteran Ofek Midani, who suffers PTSD, describes confrontation at Knesset, says MK Ofer Cassif provoked him and his friends without any reason. Watch.",
-    "link": "/news/437463",
-    "date": "Nov 30, 2026"
-  },
-  "flash_698946": {
-    "description": "Magen David Adom reveals why every year, people choke on sufganiyot, offers tips on how to eat the treat safely.",
-    "link": "/news/437460",
-    "date": "Nov 30, 2026"
-  },
-  "flash_698944": {
-    "description": "US President Donald Trump says Israel should not strike Iran before a stable government is formed, claims not to have given Netanyahu approval for strike.",
-    "link": "/news/437459",
-    "date": "Nov 30, 2026"
-  },
-  "flash_698942": {
-    "description": "Guinness World Records has recognized Lia Koenig as the world's oldest working actress following a review initiated by her colleagues.",
-    "link": "/news/437458",
-    "date": "Nov 30, 2026"
-  },
-  "flash_698940": {
-    "description": "Receiving Japan’s and Colombia’s new ambassadors, President Isaac Herzog backs Gaza stabilization force, welcomes opportunity to rebuild ties with Spain.",
-    "link": "/news/437454",
-    "date": "Nov 30, 2026"
-  },
-  "flash_699046": {
-    "description": "The new Spanish government faces many tough challenges, but hopefully will change Sanchez's Spain where three elderly tourists in a Madrid museum wearing a Star of David were called “child killers\" and “murderers\" and where the museum staff reacted by expelling the peaceful Jews instead of the aggressors. Opinion.",
-    "link": "/news/437535",
-    "date": "Dec 1, 2026"
-  },
-  "flash_699045": {
-    "description": "Ahead of a vote on extending UNRWA's mandate, UN Watch presents information on over 800 Hamas and Islamic Jihad terrorists who attended the agency's schools or worked for it.",
-    "link": "/news/437533",
-    "date": "Dec 1, 2026"
-  },
-  "flash_699042": {
-    "description": "The short-term former prime minister thinks an Arab-backed minority government is a danger to the country, but the “Change Bloc\" believes that he will cave in the end. Opinion.",
-    "link": "/news/437532",
-    "date": "Dec 1, 2026"
-  },
-  "flash_699043": {
-    "description": "Gadi Eisenkot thanks Trump for his support of Israel, discussing the Iranian threat, Hamas disarmament, and the expansion of the Abraham Accords.\n\nRead more.",
-    "link": "/flashes",
-    "date": "Dec 1, 2026"
-  },
-  "flash_699041": {
-    "description": "Fires reportedly damaged two churches near Ramallah before dawn Tuesday, and racist graffiti was found on the walls of both buildings, according to the Palestinian Authority news agency WAFA. Local sources cited by the agency alleged that Jewish settlers set the fires and wrote the slogans.\n\nResidents of Taybeh, east of Ramallah, extinguished the fire at the town’s Melkite Greek Catholic church. In Aboud, northwest of Ramallah, civil defense crews put out the fire at the Latin monastery church. WAFA reported extensive damage to both churches.",
-    "link": "/flashes",
-    "date": "Dec 1, 2026"
-  },
-  "flash_699040": {
-    "description": "Security forces, Civil Administration, carry out enforcement operations at four Jewish communities over the past week, seizing eight vehicles and construction equipment.",
-    "link": "/news/437531",
-    "date": "Dec 1, 2026"
-  },
-  "flash_699039": {
-    "description": "MK Tally Gotliv calls on Prime Minister Benjamin Netanyahu to change negotiating strategy, criticizes change bloc's legislative moves in Knesset.",
-    "link": "/news/437530",
-    "date": "Dec 1, 2026"
-  },
-  "flash_699038": {
-    "description": "MK Simcha Rothman warns that rushing to repeal judicial reform laws will set a precedent his camp could exploit once it regains a Knesset majority.",
-    "link": "/news/437529",
-    "date": "Dec 1, 2026"
-  },
-  "flash_699037": {
-    "description": "Yesterday (Monday), during operational activity by IDF troops in the Yellow Line area, fire was directed toward troops, posing an immediate threat. No IDF injuries were reported.\n\nThe IDF stressed that this constitutes a violation of the ceasefire agreement.\n\nImmediately afterward, strikes were carried out to remove immediate threats in the Khan Yunis area.",
-    "link": "/flashes",
-    "date": "Dec 1, 2026"
-  },
-  "flash_699036": {
-    "description": "Yisrael Beytenu chairman Avigdor Liberman picks Alex Kushnir as Minister of Immigration and Absorption over MK Yulia Malinovsky, even though Kushnir did not run for the Knesset.",
-    "link": "/news/437528",
-    "date": "Dec 1, 2026"
-  },
-  "flash_699035": {
-    "description": "Chief Rabbi Kalman Ber praises work of Chabad-Lubavitch emissaries worldwide, former soccer player Ben Rahav shares story of his return to religious observance with those attending the celebration.",
-    "link": "/news/437527",
-    "date": "Dec 1, 2026"
-  },
-  "flash_699034": {
-    "description": "Lebanese authorities arrest former Syrian general Bassam al-Hassan on a French warrant over his alleged involvement in the deadly 2013 Damascus chemical attack.",
-    "link": "/news/437526",
-    "date": "Dec 1, 2026"
-  },
-  "flash_699033": {
-    "description": "The Portland Trail Blazers announced that Deni Avdija is listed as questionable for Tuesday night's game against the Minnesota Timberwolves after suffering a right quadriceps contusion against the New Orleans Pelicans.\n\nThe update suggests that the Israeli basketball player's injury is likely not as serious as initially feared and that he could return to action soon.",
-    "link": "/flashes",
-    "date": "Dec 1, 2026"
-  },
-  "flash_699032": {
-    "description": "Toronto police confirm 84 people were arrested and released at a Masar Badil gathering, saying the YWCA was unaware it had rented space to the terror group.",
-    "link": "/news/437525",
-    "date": "Dec 1, 2026"
-  },
-  "flash_699031": {
-    "description": "The Saudi-led military coalition announced that it had intercepted two cruise missiles and six drones launched by the Houthis from Yemen. According to the statement, some were launched toward the Saudi capital, Riyadh.",
-    "link": "/flashes",
-    "date": "Dec 1, 2026"
-  },
-  "flash_699030": {
-    "description": "The Brooklyn Nets squandered a 20-point lead at home on Monday night, losing 109-101 to the Oklahoma City Thunder, who snapped a four-game losing streak.\n\nDanny Wolf scored three points in 25 minutes of action. Brooklyn's other Israeli player, Ben Saraf, did not play once again.",
-    "link": "/flashes",
-    "date": "Dec 1, 2026"
-  },
-  "flash_699029": {
-    "description": "Palestinian Arabs claim that Jews set fire to several Palestinian Arab vehicles and spray-painted hostile graffiti in the town of Aboud, northwest of Ramallah.",
-    "link": "/flashes",
-    "date": "Dec 1, 2026"
-  },
-  "flash_699028": {
-    "description": "German police arrest a 22-year-old Jordanian student after a security threat prompts the closure of Trier's Christmas market and a major police operation.",
-    "link": "/news/437524",
-    "date": "Dec 1, 2026"
-  },
-  "flash_699027": {
-    "description": "A senior US official says sanctions and the naval blockade have crippled Iran’s economy, as Tehran threatens retaliation and diplomatic efforts continue.",
-    "link": "/news/437523",
-    "date": "Dec 1, 2026"
-  },
-  "flash_699026": {
-    "description": "Vice President JD Vance meets Michigan Senator-elect Abdul El-Sayed to discuss potential cooperation on healthcare and economic issues despite past clashes.",
-    "link": "/news/437522",
-    "date": "Dec 1, 2026"
-  },
-  "flash_699025": {
-    "description": "A US immigration judge rules against Georgetown researcher Badar Khan Suri in his fight against deportation, as separate litigation over his detention continues.",
-    "link": "/news/437521",
-    "date": "Dec 1, 2026"
-  },
-  "flash_699024": {
-    "description": "MK Almog Cohen (Likud) lashed out at members of the opposition bloc during a speech in the Knesset plenum, saying, \"Starting tomorrow evening, bereaved families will gather outside your homes and ask you, your children, your husbands and your wives: How dare you choose them over us?\"\n\nCohen added, \"Starting tomorrow, you will be hounded in synagogues and shopping centers. Just as you did to me with my children, I will do to you with your children.\"",
-    "link": "/flashes",
-    "date": "Dec 1, 2026"
-  },
-  "flash_699023": {
-    "description": "President Trump receives an update from senior Board of Peace officials on efforts to implement his Gaza plan, disarm Hamas and deploy international forces.",
-    "link": "/news/437520",
-    "date": "Dec 1, 2026"
-  },
-  "flash_699022": {
-    "description": "The Knesset plenum approved in its first reading overnight a bill to reverse changes aimed at curtailing the Attorney General's powers, with 53 MKs voting in favor and 35 against.\n\nThe bill will return to the special committee for further deliberations ahead of the next stage of the legislative process.",
-    "link": "/news/437518",
-    "date": "Dec 1, 2026"
-  },
-  "flash_699021": {
-    "description": "Scottish singer Morgan Cunningham is not Jewish and does not speak Hebrew, but her rendition of the Miami Boys Choir's \"Yerushalayim\" has become a viral sensation.",
-    "link": "/news/437519",
-    "date": "Dec 1, 2026"
-  },
-  "flash_699020": {
-    "description": "A man in his 40s was critically injured after being struck by a vehicle while riding an electric bicycle on Route 6403 near Ein Shemer.\n\nMagen David Adom paramedics provided medical treatment and evacuated him to Hillel Yaffe Hospital while performing resuscitation efforts.",
-    "link": "/flashes",
-    "date": "Dec 1, 2026"
-  },
-  "flash_699019": {
-    "description": "A federal judge grants a stay of execution to convicted Fort Hood terrorist Nidal Hasan, giving him until June 1, 2027, to challenge his death sentence.",
-    "link": "/news/437517",
-    "date": "Dec 1, 2026"
-  },
-  "flash_699018": {
-    "description": "The Knesset plenum approved in its first reading a bill to reverse changes to the composition of the Judicial Selection Committee and its decision-making procedures.\n\nThe bill passed with 60 MKs voting in favor, 43 against, and no abstentions. The legislation, which seeks to restore the committee's composition and operating procedures to those in place before the law was amended, will return to the special committee for further deliberations.\n\nRead more",
-    "link": "/flashes",
-    "date": "Dec 1, 2026"
-  },
-  "flash_699017": {
-    "description": "A new congressional report accuses senior CIA officials of concealing the extent of the agency's knowledge of Lee Harvey Oswald before JFK's assassination.",
-    "link": "/news/437516",
-    "date": "Dec 1, 2026"
-  },
-  "flash_699016": {
-    "description": "MK Limor Sonn Har Melech speaks to Arutz Sheva-Israel National News about the possibility that Otzma Yehudit will be left out of the next government, even if a unity government is formed.",
-    "link": "/news/437515",
-    "date": "Nov 30, 2026"
+    "date": "Dec 4, 2026"
+  },
+  "flash_699376": {
+    "description": "Think of one thing you know you should fix, An apology you’ve been putting off. A mitzvah you let slip. Nothing is forcing your hand. Life is good, thank G-d. That is exactly why now is the time.",
+    "link": "/news/437819",
+    "date": "Dec 3, 2026"
+  },
+  "flash_699375": {
+    "description": "Yair Golan claims Sara Netanyahu implied that he had prior knowledge of the October 7 attack. In her statement of defense, she argues that she merely raised questions.",
+    "link": "/news/437818",
+    "date": "Dec 3, 2026"
+  },
+  "flash_699373": {
+    "description": "Five local authorities in the Coastal Subdistrict practiced earthquake response at multiple destruction sites using AI simulations. Col. (res.) Amichai Kedar explains why helping residents before national aid is mobilized is the key test.",
+    "link": "/news/437816",
+    "date": "Dec 3, 2026"
+  },
+  "flash_699371": {
+    "description": "As talks between UTJ and the Eisenkot government advance, the Satmar Rebbe revealed that members of his community have launched an international effort to block the conscription of haredi men.",
+    "link": "/news/437815",
+    "date": "Dec 3, 2026"
+  },
+  "flash_699369": {
+    "description": "China's government is proposing a new law aimed at preventing people from developing feelings for machines. Humanoid robots would be required to remind users that they are not human.",
+    "link": "/news/437814",
+    "date": "Dec 3, 2026"
   }
 }

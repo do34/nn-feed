@@ -1,59 +1,4 @@
 {
-  "flash_699967": {
-    "description": "A new Bahrain-Greece maritime coalition highlights growing threats to submarine cables, global internet connectivity and critical digital infrastructure. Opinion.",
-    "link": "/news/438301",
-    "date": "Dec 10, 2026"
-  },
-  "flash_699966": {
-    "description": "Against the backdrop of the draft exemption framework being advanced by the new government, Chief of Staff Eyal Zamir made cllear that the IDF will need to increase its personnel numbers in the coming years to fulfill its security missions.",
-    "link": "/news/438300",
-    "date": "Dec 10, 2026"
-  },
-  "flash_699964": {
-    "description": "IAEA chief Rafael Grossi warns that any nuclear agreement with Iran would amount to little more than a promise on paper without international inspections.",
-    "link": "/news/438299",
-    "date": "Dec 10, 2026"
-  },
-  "flash_699962": {
-    "description": "Singer Idan Amedi visits an oncology ward at the initiative of one of its patients, celebrating Hanukkah with cancer patients and their families.",
-    "link": "/news/438297",
-    "date": "Dec 10, 2026"
-  },
-  "flash_699960": {
-    "description": "President Trump pays tribute to Flydubai hero Yaniv Hayun at his second White House Hanukkah reception, presenting him with a special gift.",
-    "link": "/news/438295",
-    "date": "Dec 10, 2026"
-  },
-  "flash_699958": {
-    "description": "Yeruham residents protest against the emerging government and the possible transfer of the Bedouin Authority to Yair Golan. Rabbi Shmuel Sasson appeals to MK Tal Ohana.",
-    "link": "/news/438293",
-    "date": "Dec 10, 2026"
-  },
-  "flash_699956": {
-    "description": "The US Senate failed to advance a bill aimed at preventing a federal government shutdown this weekend. Only 45 senators supported the measure, short of the 60 votes required, while 50 opposed it, including six Republicans.\n\nEarlier, the House of Representatives overwhelmingly approved a bill extending government funding through March 19. One of the sticking points in the negotiations is the Democrats' demand to restrict funding for the war in Iran.\n\nIf no agreement is reached by midnight Friday, it will mark the fourth government shutdown since President Donald Trump returned to the White House.",
-    "link": "/flashes",
-    "date": "Dec 10, 2026"
-  },
-  "flash_699955": {
-    "description": "Trump pushes back against Democratic demands to withdraw US troops from the conflict with Iran, insisting that Tehran must never acquire nuclear weapons.",
-    "link": "/news/438291",
-    "date": "Dec 10, 2026"
-  },
-  "flash_699953": {
-    "description": "MK Jonathan Shalev, one of the leaders of the reservists' protest movement, asked Yair Lapid to appoint him Deputy Foreign Minister but was turned down.",
-    "link": "/news/438290",
-    "date": "Dec 10, 2026"
-  },
-  "flash_699951": {
-    "description": "At a White House Hanukkah reception, Trump highlights his support for Israel, guarantees Iran will not obtain nuclear weapons and hints at possible strike on its Pickaxe Mountain facility.",
-    "link": "/news/438289",
-    "date": "Dec 10, 2026"
-  },
-  "flash_699949": {
-    "description": "Otzma Yehudit chairman Itamar Ben Gvir praised MK Eliakim Stark following his decision to vote against the new government.\n\n\"MK Rabbi Eliakim Stark, blessed are you and fortunate is your lot. I stand with you. The people of Israel are behind you!\" Ben Gvir wrote.",
-    "link": "/news/438288",
-    "date": "Dec 10, 2026"
-  },
   "flash_629916": {
     "description": "Arutz Sheva-Israel National News is stopping its round-the-clock news updates at this time in honor of the start of Shabbat in North America, where they are being written now.\n\nUpdates will resume Saturday night from Israel, following the conclusion of Shabbat at 17:16 Jerusalem time.\n\nShabbat Shalom!",
     "link": "/flashes",
@@ -288,5 +233,85 @@
     "description": "Three terrorists cross yellow line, plant explosives in northern Gaza; IDF takes action.",
     "link": "/news/438450",
     "date": "Dec 12, 2026"
+  },
+  "flash_700219": {
+    "description": "A day after angry attacks over Shabbat desecration, Yated Ne'eman this morning accuses right-wing media outlets of fueling hatred toward yeshiva students.",
+    "link": "/news/438514",
+    "date": "Dec 13, 2026"
+  },
+  "flash_700218": {
+    "description": "While passing a permanent draft exemption law is expected to take months, the prime minister must immediately decide whether to revoke municipal tax benefits for Haredi men subject to conscription.",
+    "link": "/news/438513",
+    "date": "Dec 13, 2026"
+  },
+  "flash_700216": {
+    "description": "Shlomo Leon, 51, was diagnosed with an arrhythmia after a routine run ended in the ER. Following treatment at Wolfson Medical Center, he returned to racing, urging athletes, \"Don't ignore warning signs. Get checked in time\".",
+    "link": "/news/438509",
+    "date": "Dec 13, 2026"
+  },
+  "flash_700214": {
+    "description": "Dr. Natalie Shenker says she endured a week of relentless antisemitic abuse, including in hospital, and urges British Jews to leave the country as soon as possible.",
+    "link": "/news/438507",
+    "date": "Dec 13, 2026"
+  },
+  "flash_700212": {
+    "description": "Environmental Protection Minister Noam Tibon has decided to appoint Eytan Schwartz as his ministry's director general. Schwartz held a series of senior positions at the Tel Aviv-Yafo Municipality for about 15 years.",
+    "link": "/news/438505",
+    "date": "Dec 13, 2026"
+  },
+  "flash_700210": {
+    "description": "The IDF plans to ask the Eisenkot government to legislate a permanent 32-month service term, while also considering extending compulsory service to three years amid personnel shortages.",
+    "link": "/news/438503",
+    "date": "Dec 13, 2026"
+  },
+  "flash_700208": {
+    "description": "Reservists who voted for the bloc led by Gadi Eisenkot tell i24NEWS of their distress over the gap between campaign promises and the post-election reality.",
+    "link": "/news/438501",
+    "date": "Dec 13, 2026"
+  },
+  "flash_700206": {
+    "description": "The health minister reveals how the move against Bennett took shape within hours, why he considered resigning from the Knesset and why the two have not spoken since the split.",
+    "link": "/news/438499",
+    "date": "Dec 13, 2026"
+  },
+  "flash_700204": {
+    "description": "A brief spell of rain will peak tonight, with a break in precipitation expected on Tuesday ahead of another weather system arriving on Wednesday.",
+    "link": "/news/438497",
+    "date": "Dec 13, 2026"
+  },
+  "flash_700202": {
+    "description": "The Saudi-led coalition announced that it had intercepted a drone launched by the Houthis towards the capital Riyadh area.",
+    "link": "/flashes",
+    "date": "Dec 13, 2026"
+  },
+  "flash_700200": {
+    "description": "A federal judge rejects Boston Marathon bomber Dzhokhar Tsarnaev's claims of juror bias, leaving his death sentence intact after reviewing the evidence.",
+    "link": "/news/438494",
+    "date": "Dec 13, 2026"
+  },
+  "flash_700198": {
+    "description": "A Texas man is arrested after AI company Anthropic alerts the FBI to alleged threats against a synagogue in San Antonio.",
+    "link": "/news/438492",
+    "date": "Dec 13, 2026"
+  },
+  "flash_700196": {
+    "description": "Britain's Atomic Energy Authority confirms a cybersecurity breach that disrupted operations, amid growing concerns over cyberattacks targeting UK institutions.",
+    "link": "/news/438490",
+    "date": "Dec 13, 2026"
+  },
+  "flash_700194": {
+    "description": "Egyptian President Abdel Fattah al-Sisi reaffirms Cairo's commitment to peace with Israel and calls for implementation of President Trump's Gaza peace plan.",
+    "link": "/news/438488",
+    "date": "Dec 13, 2026"
+  },
+  "flash_700192": {
+    "description": "US Ambassador Mike Huckabee says Washington will work smoothly with Israel's new government and predicts little change in policy on Gaza, Lebanon and Iran.",
+    "link": "/news/438486",
+    "date": "Dec 13, 2026"
+  },
+  "flash_700190": {
+    "description": "Yemen's Houthis claim five operations against Saudi targets, including Jeddah's port and a key oil pipeline, amid escalating hostilities with Riyadh.",
+    "link": "/news/438485",
+    "date": "Dec 13, 2026"
   }
 }

@@ -1,89 +1,4 @@
 {
-  "flash_700308": {
-    "description": "President Trump says Israel must decide whether to resume strikes on Iran, describes Eisenkot's outlook as similar to Netanyahu's and pushes Saudi normalization.",
-    "link": "/news/438573",
-    "date": "Dec 14, 2026"
-  },
-  "flash_700307": {
-    "description": "Foreign Minister Yair Lapid spoke with his Ukrainian counterpart, Andrii Sybiha, who congratulated him on taking office and on the change of government in Israel.\n\nLapid said, \"I had the privilege of standing alongside Ukraine during my previous tenure as Foreign Minister when the war broke out. I reiterated my support for Ukraine's right to sovereignty and territorial integrity. The ties between our countries are deep and important, and we look forward to working together. Our teams are working to arrange a meeting soon.\"",
-    "link": "/flashes",
-    "date": "Dec 14, 2026"
-  },
-  "flash_700306": {
-    "description": "Former Canadian Prime Minister Paul Martin, who led Canada from 2003 to 2006 and oversaw a shift toward a more supportive policy on Israel at the UN, has died.",
-    "link": "/news/438572",
-    "date": "Dec 14, 2026"
-  },
-  "flash_700305": {
-    "description": "Opposition leader Benjamin Netanyahu filed a 500,000-shekel defamation lawsuit against Yoav Horowitz, who previously served as his chief of staff and acting director-general of the Prime Minister's Office, and later became one of the founders of the Yashar party and a senior member of Gadi Eisenkot's negotiating team.\n\nIn the lawsuit, Netanyahu alleges that Horowitz leveled serious and baseless national security-related accusations against him during the election campaign. At the center of the lawsuit is an interview Horowitz gave to Channel 12 News, in which he said, \"We must assume that, as we speak, Benjamin Netanyahu is a Qatari agent.\" Later in the interview, he added, \"The man who sends my children and yours to war is suspected of being a Qatari agent.\"",
-    "link": "/flashes",
-    "date": "Dec 14, 2026"
-  },
-  "flash_700304": {
-    "description": "Hamas attacks Foreign Minister Yair Lapid over his inaugural address, rejecting his expressions of empathy for Gazans and his stance on Palestinian statehood.",
-    "link": "/news/438571",
-    "date": "Dec 14, 2026"
-  },
-  "flash_700303": {
-    "description": "A woman approximately 70 years old died on Sunday evening in a fire that broke out in a residential building in Petah Tikva.\n\nMagen David Adom teams dispatched to the scene found her with no signs of life and were forced to pronounce her dead at the scene.",
-    "link": "/flashes",
-    "date": "Dec 14, 2026"
-  },
-  "flash_700302": {
-    "description": "Kalman Liebskind criticizes guidelines issued to Kan News staff regarding the use of expressions such as \"terror supporters\" and \"a government without a Jewish majority.\"",
-    "link": "/news/438570",
-    "date": "Dec 14, 2026"
-  },
-  "flash_700384": {
-    "description": "Honenu contacted police over footage it says shows a pickup driver drawing a sharp metal object and approaching Tel Aviv protesters. It alleges officers let him leave without detention, and seeks a criminal probe and a review of police conduct.",
-    "link": "/news/438641",
-    "date": "Dec 14, 2026"
-  },
-  "flash_700382": {
-    "description": "The IDF and Binyamin Regional Council complete restoration work at the Faran Monastery near Jerusalem following an incident of anti-Christian vandalism.",
-    "link": "/news/438640",
-    "date": "Dec 14, 2026"
-  },
-  "flash_700381": {
-    "description": "After events during his military service left him unable to speak, Elnatan used a notebook to communicate. In a Kan 11 interview, he recounts his rehabilitation, his mentor who fell in the war, and the faith that gave him strength.",
-    "link": "/news/438639",
-    "date": "Dec 14, 2026"
-  },
-  "flash_700377": {
-    "description": "A sign at a Clalit clinic directed patients who had consulted ChatGPT to seek a second opinion from Gemini rather than a doctor. Clalit clarified that it was a local initiative, and the sign was removed.",
-    "link": "/news/438635",
-    "date": "Dec 14, 2026"
-  },
-  "flash_700375": {
-    "description": "At a Likud faction meeting, Benjamin Netanyahu attacked the Eisenkot government's reliance on Arab parties, citing Muslim mayors in London and New York and possible changes in Jerusalem. He warned, \"Moshe Lion will be the first victim\".",
-    "link": "/news/438633",
-    "date": "Dec 14, 2026"
-  },
-  "flash_700372": {
-    "description": "Bezeq signs a NIS 240 million agreement for a new undersea cable connecting Israel and Italy, aiming to strengthen Israel's global digital standing.",
-    "link": "/news/438630",
-    "date": "Dec 14, 2026"
-  },
-  "flash_700367": {
-    "description": "Head of the National Public Diplomacy Directorate Tzipi Hotovely has concluded her term following the change of government.\n\nThe outgoing head of the directorate stated: \"I thank outgoing Prime Minister Netanyahu for his trust and for the privilege of working alongside him during a fateful period for the State of Israel. I will continue to work for the people of Israel wherever I am needed.\"",
-    "link": "/flashes",
-    "date": "Dec 14, 2026"
-  },
-  "flash_700365": {
-    "description": "Likud leader Benjamin Netanyahu criticized the Eisenkot government's decision to establish a state commission of inquiry into the October 7 massacre during a faction meeting.",
-    "link": "/news/438625",
-    "date": "Dec 14, 2026"
-  },
-  "flash_700359": {
-    "description": "Bennett warns the appointment puts billions in taxpayer money in the hands of an MK who opposes haredi military service, while Hendel brands Pindrus 'the draft evaders' Robin Hood.'",
-    "link": "/news/438619",
-    "date": "Dec 14, 2026"
-  },
-  "flash_700357": {
-    "description": "Police release helmet-camera footage of undercover Jerusalem Border Police officers, Jerusalem District police officers, operating to arrest suspects affiliated with Hamas in the Old City.",
-    "link": "/news/438617",
-    "date": "Dec 14, 2026"
-  },
   "flash_700488": {
     "description": "General Atomics plans to invest $600 million in reviving MQ-9 Reaper drone production following the loss of more than 48 aircraft in the Iran war.",
     "link": "/news/438719",
@@ -223,5 +138,40 @@
     "description": "The Knesset gives final approval, by a vote of 58 to 42, to the repeal of the broadcasting reform spearheaded by former Communications Minister Shlomo Karhi.",
     "link": "/news/438857",
     "date": "Dec 17, 2026"
+  },
+  "flash_700675": {
+    "description": "US envoy Thomas Barrack seeks to revive negotiations between Israel and Syria following the formation of Prime Minister Gadi Eisenkot's government.",
+    "link": "/news/438864",
+    "date": "Dec 17, 2026"
+  },
+  "flash_700674": {
+    "description": "One of those wounded when the IDF mistakenly fired at a UN outpost in Syria underwent orthopedic surgery at Rambam Hospital and is listed in serious but stable condition.\n\nTwo women wounded in the incident underwent surgery overnight and are listed in moderate condition.",
+    "link": "/flashes",
+    "date": "Dec 17, 2026"
+  },
+  "flash_700668": {
+    "description": "MK Almog Cohen criticized Internal Security Minister Yair Golan, accusing him of ignoring an incident in which a teenage protester was struck by a vehicle and unlawfully interfering in police operations during demonstrations.\n\nCohen accused Golan of legitimizing violence against protesters, saying, \"Violence is violence and must be condemned. I condemn violence of any kind.\"",
+    "link": "/flashes",
+    "date": "Dec 17, 2026"
+  },
+  "flash_700665": {
+    "description": "The Yashar party welcomed the approval of the repeal of the communications law in its second and third readings in the Knesset plenum.\n\n\"This completes the repeal of three key laws of the judicial overhaul: The law changing the composition of the Judicial Selection Committee, the Attorney General law, and the communications law,\" the party said.\n\n\"The government and coalition continue to work together in full coordination to fulfill their commitments to the public, repair the damage caused by the previous government, and strengthen the independence of state institutions,\" the party added.",
+    "link": "/flashes",
+    "date": "Dec 17, 2026"
+  },
+  "flash_700664": {
+    "description": "After being arrested at a right-wing protest in Tel Aviv on suspicion of assaulting a police officer, Mordy Adler describes the severe violence he claims he suffered inside a police vehicle.",
+    "link": "/news/438858",
+    "date": "Dec 17, 2026"
+  },
+  "flash_700656": {
+    "description": "Brig. Gen. (res.) Gal Hirsch, appointed by Netanyahu at the outbreak of the Swords of Iron war, has submitted his resignation following the formation of the new government.",
+    "link": "/news/438852",
+    "date": "Dec 16, 2026"
+  },
+  "flash_700653": {
+    "description": "Two veteran Australian media figures drew criticism for their remarks on the anniversary of the massacre at a Hanukkah celebration in Sydney. One wrote, \"Six pages on Bondi. Enough already\".",
+    "link": "/news/438849",
+    "date": "Dec 16, 2026"
   }
 }

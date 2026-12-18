@@ -4,24 +4,51 @@
         <description><![CDATA[Latest news flashes from Israel National News]]></description>
         <link>https://www.israelnationalnews.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 18 Dec 2026 14:43:49 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 19:31:08 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/do34/nn-feed/rss-updates/rss/inn.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 18 Dec 2026 14:43:49 GMT</pubDate>
+        <pubDate>Fri, 18 Dec 2026 19:31:08 GMT</pubDate>
         <language><![CDATA[en-us]]></language>
         <ttl>60</ttl>
+        <item>
+            <title><![CDATA[Hezbollah rejects UNIFIL withdrawal and vows to keep fighting]]></title>
+            <description><![CDATA[Hezbollah rejects UNIFIL withdrawal and vows to keep fighting]]></description>
+            <link>https://www.israelnationalnews.com/flashes</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700838</guid>
+            <pubDate>Thu, 17 Dec 2026 19:29:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Security Council sets deadline for UNIFIL's permanent withdrawal from Lebanon]]></title>
+            <description><![CDATA[UN Security Council approves resolution permanently ending UNIFIL's mandate on December 31, with its withdrawal from southern Lebanon to be completed in 2027.
+
+(Arutz Sheva-Israel National News' North American desk is keeping you updated until the start of Shabbat in New York. The time posted automatically on all Israel National News articles, however, is Israeli time.)]]></description>
+            <link>https://www.israelnationalnews.com/news/439000</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439000</guid>
+            <pubDate>Fri, 18 Dec 2026 18:06:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Rule of Law means trials, not detention without charge]]></title>
             <description><![CDATA[Rule of Law means trials, not detention without charge]]></description>
             <link>https://www.israelnationalnews.com/flashes</link>
             <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700835</guid>
-            <pubDate>Thu, 17 Dec 2026 13:47:00 GMT</pubDate>
+            <pubDate>Fri, 18 Dec 2026 13:47:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Prime Minister Eisenkot speaks with Indian counterpart Modi]]></title>
+            <description><![CDATA[Prime Minister Gadi Eisenkot spoke on Friday with Indian Prime Minister Narendra Modi, who called to congratulate him on taking office. Eisenkot thanked Modi for his friendship with Israel and his support during the war.
+
+Eisenkot stressed India's central role in Israeli foreign policy and expressed his intention to strengthen the strategic partnership, advance a bilateral free trade agreement, and expand cooperation between the two countries.
+
+The leaders also discussed Iran, with Eisenkot emphasizing that preventing the Islamic Republic from acquiring nuclear weapons is a top Israeli priority. Eisenkot expressed his desire to expand the Abraham Accords and advance regional ties in the Middle East.]]></description>
+            <link>https://www.israelnationalnews.com/flashes</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700834</guid>
+            <pubDate>Fri, 18 Dec 2026 13:17:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Initial report: Flock of sheep stolen from Jewish shepherd near Beit El]]></title>
             <description><![CDATA[Initial report: Flock of sheep stolen from Jewish shepherd near Beit El]]></description>
             <link>https://www.israelnationalnews.com/flashes</link>
             <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700833</guid>
-            <pubDate>Thu, 17 Dec 2026 13:16:00 GMT</pubDate>
+            <pubDate>Fri, 18 Dec 2026 13:16:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Detention of suspect in assault on journalist at right-wing protest extended]]></title>
@@ -34,9 +61,9 @@ Eleven suspects, including seven minors, were brought before the court today on 
         </item>
         <item>
             <title><![CDATA[Petition: Ministers who supported refusal to serve must face October 7 inquiry]]></title>
-            <description><![CDATA[Petition: Ministers who supported refusal to serve must face October 7 inquiry]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700831</guid>
+            <description><![CDATA[Lavi petitions the Supreme Court to clarify whether the October 7 inquiry will examine refusal to serve, its impact, and ministers' role in encouraging it.]]></description>
+            <link>https://www.israelnationalnews.com/news/438997</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/438997</guid>
             <pubDate>Fri, 18 Dec 2026 13:13:00 GMT</pubDate>
         </item>
         <item>
@@ -69,7 +96,11 @@ Eleven suspects, including seven minors, were brought before the court today on 
         </item>
         <item>
             <title><![CDATA[Apology tour continues: Lapid meets with WCK founder, apologizes for aid workers' deaths]]></title>
-            <description><![CDATA[Apology tour continues: Lapid meets with WCK founder, apologizes for aid workers' deaths]]></description>
+            <description><![CDATA[Foreign Minister Yair Lapid met with World Central Kitchen (WCK) founder Chef José Andrés to discuss humanitarian cooperation in Gaza.
+
+Lapid expressed sorrow over the deaths of seven WCK aid workers in Gaza in 2024 and thanked the organization for distributing more than two million hot meals to Israeli evacuees from communities near Gaza and the northern border following the October 7 attacks.
+
+The two discussed expanding humanitarian cooperation and improving living conditions for Gaza's civilian population while ensuring that aid reaches those in need and is not exploited by Hamas terrorists.]]></description>
             <link>https://www.israelnationalnews.com/flashes</link>
             <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700826</guid>
             <pubDate>Fri, 18 Dec 2026 12:17:00 GMT</pubDate>
@@ -164,9 +195,9 @@ As part of these operations, the forces questioned approximately 1,000 suspects 
         </item>
         <item>
             <title><![CDATA[Religious Zionist rabbis urge the public to join mass protests without violence]]></title>
-            <description><![CDATA[Religious Zionist rabbis urge the public to join mass protests without violence]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700813</guid>
+            <description><![CDATA[Responding to government moves, the rabbis urged the public to defend Israel’s security and Jewish character with dignity.]]></description>
+            <link>https://www.israelnationalnews.com/news/438982</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/438982</guid>
             <pubDate>Fri, 18 Dec 2026 09:12:00 GMT</pubDate>
         </item>
         <item>
@@ -206,9 +237,9 @@ As part of these operations, the forces questioned approximately 1,000 suspects 
         </item>
         <item>
             <title><![CDATA[MK Sonn Har-Melech's hand broken after police shove at protest]]></title>
-            <description><![CDATA[An officer forcefully shoved the MK at the Chords Bridge. Police say "reasonable force was used."]]></description>
-            <link>https://www.israelnationalnews.com/news/438976</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/news/438976</guid>
+            <description><![CDATA[MK Sonn Har-Melech's hand broken after police shove at protest]]></description>
+            <link>https://www.israelnationalnews.com/flashes</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700807</guid>
             <pubDate>Fri, 18 Dec 2026 06:47:00 GMT</pubDate>
         </item>
         <item>
@@ -266,27 +297,6 @@ As part of these operations, the forces questioned approximately 1,000 suspects 
             <link>https://www.israelnationalnews.com/flashes</link>
             <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700799</guid>
             <pubDate>Fri, 18 Dec 2026 04:15:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Eisenkot and CENTCOM chief discuss regional security threats]]></title>
-            <description><![CDATA[Eisenkot and CENTCOM chief discuss regional security threats]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700798</guid>
-            <pubDate>Fri, 18 Dec 2026 03:54:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Goldknopf: Netanyahu is a liar who broke every commitment]]></title>
-            <description><![CDATA[Goldknopf: Netanyahu is a liar who broke every commitment]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700797</guid>
-            <pubDate>Fri, 18 Dec 2026 03:32:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[France unveils new plan to slow UNIFIL's departure]]></title>
-            <description><![CDATA[France unveils new plan to slow UNIFIL's departure]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700796</guid>
-            <pubDate>Fri, 18 Dec 2026 03:09:00 GMT</pubDate>
         </item>
     </channel>
 </rss>

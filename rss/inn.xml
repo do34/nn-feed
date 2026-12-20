@@ -4,11 +4,66 @@
         <description><![CDATA[Latest news flashes from Israel National News]]></description>
         <link>https://www.israelnationalnews.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 19 Dec 2026 22:48:49 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 01:42:25 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/do34/nn-feed/rss-updates/rss/inn.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 19 Dec 2026 22:48:49 GMT</pubDate>
+        <pubDate>Sun, 20 Dec 2026 01:42:25 GMT</pubDate>
         <language><![CDATA[en-us]]></language>
         <ttl>60</ttl>
+        <item>
+            <title><![CDATA[Health Minister Ginzburg slams Netanyahu: He's sowing chaos in the country]]></title>
+            <description><![CDATA[Health Minister Eitan Ginzburg criticized opposition leader Benjamin Netanyahu following the riots during the anti-government protests.
+
+"What's happening in the streets is simply terrible. The opposition leader is sowing chaos in the country and whipping up the crowds to set the streets ablaze with violence. And why? Not over policies, plans, or decisions. Simply because he lost power and is no longer Prime Minister," he wrote on X.
+
+"People have the right to demonstrate, protest, and speak out against the government. In a democracy, that is both desirable and welcome. But what has happened to us as a society? How have racism and violence reared their ugly heads? This is neither Jewish nor Israeli. Stop the madness," Ginzburg added.]]></description>
+            <link>https://www.israelnationalnews.com/flashes</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700903</guid>
+            <pubDate>Sun, 20 Dec 2026 01:29:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Police: Rioters set police car on fire in Tel Aviv]]></title>
+            <description><![CDATA[Police: Rioters set police car on fire in Tel Aviv]]></description>
+            <link>https://www.israelnationalnews.com/flashes</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700901</guid>
+            <pubDate>Sun, 20 Dec 2026 01:02:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Photojournalist suffers head injury from rock thrown by protesters in Tel Aviv]]></title>
+            <description><![CDATA[Ynet photojournalist Ido Erez suffered a head injury after being struck by a rock thrown by protesters during the riots in Tel Aviv.
+
+Erez was evacuated to Ichilov Hospital with bleeding from his head.]]></description>
+            <link>https://www.israelnationalnews.com/news/439018</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439018</guid>
+            <pubDate>Sun, 20 Dec 2026 00:33:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Train chaos: Yariv Levin sends urgent letter to Transportation Minister]]></title>
+            <description><![CDATA[Train chaos: Yariv Levin sends urgent letter to Transportation Minister]]></description>
+            <link>https://www.israelnationalnews.com/flashes</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700899</guid>
+            <pubDate>Sun, 20 Dec 2026 00:03:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Police: Rioting continues in Tel Aviv, police vehicles damaged]]></title>
+            <description><![CDATA[Police: Rioting continues in Tel Aviv, police vehicles damaged]]></description>
+            <link>https://www.israelnationalnews.com/flashes</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700898</guid>
+            <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Right-wing protests: 34 injured evacuated to hospitals, more than 20 arrested]]></title>
+            <description><![CDATA[Right-wing protests: 34 injured evacuated to hospitals, more than 20 arrested]]></description>
+            <link>https://www.israelnationalnews.com/news/439018</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439018</guid>
+            <pubDate>Sat, 19 Dec 2026 23:31:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Watch: Police officer throws child to ground during right-wing protest in Eilat]]></title>
+            <description><![CDATA[Watch: Police officer throws child to ground during right-wing protest in Eilat]]></description>
+            <link>https://www.israelnationalnews.com/flashes</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700896</guid>
+            <pubDate>Sat, 19 Dec 2026 22:56:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Netanyahu to protesters: Don't raise a hand against police, document and share]]></title>
             <description><![CDATA[Former Prime Minister Benjamin Netanyahu sharply criticized National Security Minister Yair Golan over what he described as police violence during demonstrations, urging protesters not to raise a hand against police officers.
@@ -23,6 +78,13 @@
             <link>https://www.israelnationalnews.com/flashes</link>
             <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700895</guid>
             <pubDate>Sat, 19 Dec 2026 22:36:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Tiny Colorado shrew ends eight-decade US mammal discovery drought]]></title>
+            <description><![CDATA[Researchers identify first new US land mammal species in more than 80 years; the shrew weighs as little as 1.1 grams, and only nine specimens are known.]]></description>
+            <link>https://www.israelnationalnews.com/news/439055</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439055</guid>
+            <pubDate>Sat, 19 Dec 2026 22:09:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Rail service collapses under protest crowds]]></title>
@@ -173,9 +235,9 @@
         </item>
         <item>
             <title><![CDATA[Chabad rabbinical court rules: Supporting the new government is forbidden]]></title>
-            <description><![CDATA[Chabad’s rabbinical court issues strongly-worded statement opposing haredi participation in the new government, warning that it puts lives at risk.]]></description>
-            <link>https://www.israelnationalnews.com/news/439033</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439033</guid>
+            <description><![CDATA[Chabad rabbinical court rules: Supporting the new government is forbidden]]></description>
+            <link>https://www.israelnationalnews.com/flashes</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700872</guid>
             <pubDate>Sat, 19 Dec 2026 19:14:00 GMT</pubDate>
         </item>
         <item>
@@ -194,9 +256,9 @@
         </item>
         <item>
             <title><![CDATA[Finance Ministry warns draft exemption plan will hurt those who serve and the economy]]></title>
-            <description><![CDATA[Finance Ministry opposes haredi service plan, says it won't meet IDF staffing needs, will bring 'double loss' for economy.']]></description>
-            <link>https://www.israelnationalnews.com/news/439031</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439031</guid>
+            <description><![CDATA[Finance Ministry warns draft exemption plan will hurt those who serve and the economy]]></description>
+            <link>https://www.israelnationalnews.com/flashes</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700869</guid>
             <pubDate>Sat, 19 Dec 2026 18:52:00 GMT</pubDate>
         </item>
         <item>
@@ -233,62 +295,6 @@
             <link>https://www.israelnationalnews.com/flashes</link>
             <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700864</guid>
             <pubDate>Sat, 19 Dec 2026 18:26:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Psalm 12: Circles and straight lines]]></title>
-            <description><![CDATA[Psalm 12: Circles and straight lines]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700863</guid>
-            <pubDate>Sat, 19 Dec 2026 18:13:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[German air force chief visits Israel for ‘Red Baron’ graduation]]></title>
-            <description><![CDATA[German air force chief visits Israel for ‘Red Baron’ graduation]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700862</guid>
-            <pubDate>Sat, 19 Dec 2026 18:12:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Shmuel Artziel, first child born after Jewish settlement resumed in Samaria, dies]]></title>
-            <description><![CDATA[Shmuel Artziel, first child born after Jewish settlement resumed in Samaria, dies]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700861</guid>
-            <pubDate>Sat, 19 Dec 2026 17:52:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Senior Analyst: 'Chief of Staff has fallen short of his own standards']]></title>
-            <description><![CDATA[Senior Analyst: 'Chief of Staff has fallen short of his own standards']]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700860</guid>
-            <pubDate>Sat, 19 Dec 2026 17:50:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Letting go of my expectations of what life was supposed to look like]]></title>
-            <description><![CDATA[Letting go of my expectations of what life was supposed to look like]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700859</guid>
-            <pubDate>Sat, 19 Dec 2026 17:44:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Cabinet set to ease draft enforcement for yeshiva students]]></title>
-            <description><![CDATA[Cabinet set to ease draft enforcement for yeshiva students]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700858</guid>
-            <pubDate>Sat, 19 Dec 2026 17:37:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Yesha Council CEO steps down, aims to bring down government]]></title>
-            <description><![CDATA[Yesha Council CEO steps down, aims to bring down government]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700857</guid>
-            <pubDate>Sat, 19 Dec 2026 17:34:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The Left never liked Jews or Judaism]]></title>
-            <description><![CDATA[The Left never liked Jews or Judaism]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700856</guid>
-            <pubDate>Sat, 19 Dec 2026 17:25:00 GMT</pubDate>
         </item>
     </channel>
 </rss>

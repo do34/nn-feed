@@ -4,299 +4,300 @@
         <description><![CDATA[Latest news flashes from Israel National News]]></description>
         <link>https://www.israelnationalnews.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 20 Dec 2026 07:39:47 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 14:06:46 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/do34/nn-feed/rss-updates/rss/inn.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 20 Dec 2026 07:39:47 GMT</pubDate>
+        <pubDate>Sun, 20 Dec 2026 14:06:46 GMT</pubDate>
         <language><![CDATA[en-us]]></language>
         <ttl>60</ttl>
         <item>
+            <title><![CDATA[France launches probe after Jewish students volunteer at IDF bases]]></title>
+            <description><![CDATA[France launches an inquiry after Jewish high school students volunteered at IDF bases during educational trips to Israel, with sanctions possible.]]></description>
+            <link>https://www.israelnationalnews.com/news/439109</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439109</guid>
+            <pubDate>Sun, 20 Dec 2026 14:01:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Thousands currently attending prayer rally against the government at the Western Wall]]></title>
+            <description><![CDATA[Thousands are currently taking part in a prayer rally at the Western Wall Plaza, marking the Fast of the Tenth of Tevet amid public controversy and protests against the Eisenkot government.
+
+The rally, led by the Tekuma movement and the protest campaign to bring down the government, is dedicated to prayers for the redemption and salvation of the Jewish people, the safety of IDF soldiers, and strengthening national unity.
+
+Among those attending the rally is MK Amichai Eliyahu. Rabbis expected to participate include Rabbi Shmuel Eliyahu, Rabbi Dudi Dudkevitch, Rabbi Zvi Tau, and Rabbi Yehoshua Shapira.]]></description>
+            <link>https://www.israelnationalnews.com/flashes</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700953</guid>
+            <pubDate>Sun, 20 Dec 2026 13:53:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Report: Tanker struck by unknown projectile off the coast of Iraq-Iran border]]></title>
+            <description><![CDATA[Report: Tanker struck by unknown projectile off the coast of Iraq-Iran border]]></description>
+            <link>https://www.israelnationalnews.com/flashes</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700952</guid>
+            <pubDate>Sun, 20 Dec 2026 13:47:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[PM Eisenkot meets with Amb. Leiter ahead of meeting with Trump]]></title>
+            <description><![CDATA[Prime Minister Gadi Eisenkot met on Sunday with outgoing Israeli Ambassador to the United States Yechiel Leiter as part of preparations ahead of his meeting with US President Donald Trump this coming Tuesday.
+
+The Prime Minister thanked outgoing Ambassador Leiter for his service and contribution to the State of Israel, and also wished a speedy and full recovery to his son, Neria Leiter, who was seriously wounded in a terrorist attack last September.
+
+Leiter and EisenkotKobi Gideon/GPO]]></description>
+            <link>https://www.israelnationalnews.com/flashes</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700951</guid>
+            <pubDate>Sun, 20 Dec 2026 13:45:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Coalition backlash: Protests outside UTJ MK Pindrus' home intensify]]></title>
+            <description><![CDATA[Dozens of young religious Zionists demonstrate outside UTJ MK Yitzhak Pindrus' home, demanding that he withdraw support for Eisenkot's government.]]></description>
+            <link>https://www.israelnationalnews.com/news/439105</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439105</guid>
+            <pubDate>Sun, 20 Dec 2026 13:41:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Mystery blasts near Tehran: Iranian site claims two scientists were killed]]></title>
+            <description><![CDATA[Iranian media reported deaths after two vehicles exploded in Safadasht, near Tehran. The local fire chief confirmed the blasts.]]></description>
+            <link>https://www.israelnationalnews.com/news/439103</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439103</guid>
+            <pubDate>Sun, 20 Dec 2026 12:57:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Right-wing activist and columnist Avigdor Eskin dies]]></title>
+            <description><![CDATA[Eskin was known for his role in the campaign against the Oslo Accords in the 1990s.]]></description>
+            <link>https://www.israelnationalnews.com/news/439102</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439102</guid>
+            <pubDate>Sun, 20 Dec 2026 12:53:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[KKL-JNF launches NIS 287 million plan to save Israel’s forests from climate damage]]></title>
+            <description><![CDATA[KKL-JNF commits NIS 287 million over the next decade to restore dying forests, plant new trees and prepare woodlands for rising temperatures and declining rainfall.]]></description>
+            <link>https://www.israelnationalnews.com/news/439101</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439101</guid>
+            <pubDate>Sun, 20 Dec 2026 12:47:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Ben Gvir threatens High Court petition over lack of charges against ex-IDF legal chief]]></title>
+            <description><![CDATA[Otzma Yehudit's leader demands an explanation from the state attorney within 10 days and threatens a High Court petition.]]></description>
+            <link>https://www.israelnationalnews.com/news/439100</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439100</guid>
+            <pubDate>Sun, 20 Dec 2026 12:44:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Rotem Sela, Israeli businesses honored for promoting rights of people with disabilities]]></title>
+            <description><![CDATA[Actress Rotem Sela and leading Israeli companies and public institutions received the 2026 Ilan Gilon Awards for their efforts to advance accessibility, inclusion and employment opportunities for people with disabilities.]]></description>
+            <link>https://www.israelnationalnews.com/news/439099</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439099</guid>
+            <pubDate>Sun, 20 Dec 2026 12:17:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[UTJ head: Draft deal must settle yeshiva students' status, not deepen divisions]]></title>
+            <description><![CDATA[Yaakov Asher welcomes Shkedi committee as first step toward a draft exemption plan, but warns the process must deliver results and urges all haredi MKs to unite.]]></description>
+            <link>https://www.israelnationalnews.com/news/439098</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439098</guid>
+            <pubDate>Sun, 20 Dec 2026 12:04:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[This is the makeup of the draft exemption committee]]></title>
+            <description><![CDATA[The panel includes the military advocate general, a deputy attorney general and senior officers. Its report is due March 1.]]></description>
+            <link>https://www.israelnationalnews.com/news/439097</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439097</guid>
+            <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Would Rabbi Tzvi Yehuda Kook Permit Ascending the Temple Mount Today?]]></title>
+            <description><![CDATA[Rabbi Elyakim Levanon believes his teacher, Rabbi Tzvi Yehuda Kook, would today permit ascending the Temple Mount, provided visitors meet the requirements of Jewish law and show the reverence due to the Temple site.]]></description>
+            <link>https://www.israelnationalnews.com/news/439096</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439096</guid>
+            <pubDate>Sun, 20 Dec 2026 11:52:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Attempted break-in at Communications Ministry in Jerusalem]]></title>
+            <description><![CDATA[Early this morning, an attempted break-in occurred at the Ministry of Communications building in Jerusalem. The burglar was caught and detained by security forces on the scene. There were no injuries, but minor property damage occurred.
+
+The Minister of Communications was briefed on the details of the incident and expressed confidence in the investigation. All avenues of investigation are being examined.]]></description>
+            <link>https://www.israelnationalnews.com/flashes</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700941</guid>
+            <pubDate>Sun, 20 Dec 2026 11:50:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Boaz Bismuth says left-wing protesters cursed him in a synagogue in front of his children]]></title>
+            <description><![CDATA[Bismuth says protesters entered a synagogue on Rosh Hashanah and told his 9-year-old daughter, “Be ashamed of your father."]]></description>
+            <link>https://www.israelnationalnews.com/news/439095</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439095</guid>
+            <pubDate>Sun, 20 Dec 2026 11:42:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Iran: Two killed in vehicle explosion in Tehran area]]></title>
+            <description><![CDATA[Two deaths were reported in a vehicle explosion in the Tehran area in Iran. According to the report, two scientists at a technology company were killed in the explosion.]]></description>
+            <link>https://www.israelnationalnews.com/flashes</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700939</guid>
+            <pubDate>Sun, 20 Dec 2026 11:34:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Galai Tzahal criticized over lone X post on Tel Aviv right-wing rally]]></title>
+            <description><![CDATA[Galai Tzahal focused on a fire on the Ayalon Highway and objects thrown at police, not on the crowds or speeches.]]></description>
+            <link>https://www.israelnationalnews.com/news/439094</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439094</guid>
+            <pubDate>Sun, 20 Dec 2026 11:19:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Liberman to seek extension of compulsory IDF service to 36 months]]></title>
+            <description><![CDATA[Once the draft exemption plan is ready, the defense minister will push for longer service and a new reserve duty law.]]></description>
+            <link>https://www.israelnationalnews.com/news/439093</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439093</guid>
+            <pubDate>Sun, 20 Dec 2026 10:54:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Digital database maps 1,336 Jewish graves in Ukraine]]></title>
+            <description><![CDATA[Ukraine’s Jews launch a four-language platform to document and protect burial sites threatened by construction and demolition.]]></description>
+            <link>https://www.israelnationalnews.com/news/439092</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439092</guid>
+            <pubDate>Sun, 20 Dec 2026 10:52:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Live: Judea and Samaria council heads protest over settlement security funding]]></title>
+            <description><![CDATA[Local authorities in Judea and Samaria are suspending operations and protesting in Jerusalem to press the government to release security funds for the settlements. Watch the Yesha Council demonstration live.]]></description>
+            <link>https://www.israelnationalnews.com/news/439091</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439091</guid>
+            <pubDate>Sun, 20 Dec 2026 10:28:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Bennett blasts Eisenkot over 'rotten deal' trading draft evasion for power]]></title>
+            <description><![CDATA[Former PM accuses government of abandoning IDF soldiers and sacrificing the serving public to secure haredi political support.]]></description>
+            <link>https://www.israelnationalnews.com/news/439089</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439089</guid>
+            <pubDate>Sun, 20 Dec 2026 10:23:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Hesder yeshivas shift toward more Torah study before IDF enlistment]]></title>
+            <description><![CDATA[An Arutz Sheva review found that several longstanding Religious Zionist hesder yeshivas are pushing back enlistment dates and extending the time students spend studying in the beit midrash.]]></description>
+            <link>https://www.israelnationalnews.com/news/439088</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439088</guid>
+            <pubDate>Sun, 20 Dec 2026 10:10:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Behind the tears of Noor Dahri]]></title>
+            <description><![CDATA[In his community, he is treated as an outcast. When the Rabbi told him, “You are very brave," he was describing a situation. And Dahri wept.]]></description>
+            <link>https://www.israelnationalnews.com/news/439087</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439087</guid>
+            <pubDate>Sun, 20 Dec 2026 10:04:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Thief snatches TV reporter’s phone during live broadcast, revealing his face]]></title>
+            <description><![CDATA[A motorcyclist in Brazil snatched a TV reporter’s phone during a live broadcast, but the feed kept running after the theft.]]></description>
+            <link>https://www.israelnationalnews.com/news/439086</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439086</guid>
+            <pubDate>Sun, 20 Dec 2026 10:02:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Government unanimously approves draft exemption framework]]></title>
+            <description><![CDATA[The government unanimously approved a decision to advance a new framework regulating haredi military enlistment and the status of Torah scholars. A special committee will formulate the law within four months.]]></description>
+            <link>https://www.israelnationalnews.com/news/439085</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439085</guid>
+            <pubDate>Sun, 20 Dec 2026 09:57:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Naama Grossbard dies after suffering critical injuries in Galilee crash]]></title>
+            <description><![CDATA[The toddler died overnight at Galilee Medical Center in Nahariya after a crash near Ya'ara. Her parents remain hospitalized.]]></description>
+            <link>https://www.israelnationalnews.com/news/439084</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439084</guid>
+            <pubDate>Sun, 20 Dec 2026 09:54:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Supreme rejects state's request for delay in yeshiva sanctions battle]]></title>
+            <description><![CDATA[Supreme Court Justice David Mintz orders the state to respond immediately to petitions challenging the withdrawal of tax benefits for yeshivas, with a hearing set for December 28.]]></description>
+            <link>https://www.israelnationalnews.com/news/439083</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439083</guid>
+            <pubDate>Sun, 20 Dec 2026 09:31:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Dafna Meir’s daughter to Haaretz reporter: “My mother was murdered in an intifada"]]></title>
+            <description><![CDATA[Josh Breiner called the Ayalon protest an “intifada." Renana Meir Cohen, whose mother was murdered, replied: “Don’t compare."]]></description>
+            <link>https://www.israelnationalnews.com/news/439082</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439082</guid>
+            <pubDate>Sun, 20 Dec 2026 09:27:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Wolf attacks three people at Kibbutz Beit Keshet]]></title>
+            <description><![CDATA[Three people suffered minor to moderate injuries when a female wolf attacked them at Kibbutz Beit Keshet in the Lower Galilee. The wolf was captured and taken for rabies testing.]]></description>
+            <link>https://www.israelnationalnews.com/news/439081</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439081</guid>
+            <pubDate>Sun, 20 Dec 2026 09:19:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Ken's Thought of the Week: Israel's Supreme Court completes its takeover]]></title>
+            <description><![CDATA[For 30 years, since Justice Aharon Barak's quiet revolution, Israel has been run by two competing governmental forces: the elected Prime Minister and his coalition of parties vs. the unelected Supreme Court and its legal position on everything it decides to meddle in. Opinion.]]></description>
+            <link>https://www.israelnationalnews.com/news/439080</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439080</guid>
+            <pubDate>Sun, 20 Dec 2026 08:40:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[76 traffic offenses, two new convictions - and just 250 hours of community service]]></title>
+            <description><![CDATA[76 traffic offenses, two new convictions - and just 250 hours of community service]]></description>
+            <link>https://www.israelnationalnews.com/flashes</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700924</guid>
+            <pubDate>Sun, 20 Dec 2026 08:32:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Eisenkot denies plans to close Channel 14 or repeal the Nation-State Law]]></title>
+            <description><![CDATA[Eisenkot denies plans to close Channel 14 or repeal the Nation-State Law]]></description>
+            <link>https://www.israelnationalnews.com/flashes</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700923</guid>
+            <pubDate>Sun, 20 Dec 2026 08:23:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The holiness of Holocaust victims and fallen IDF solders]]></title>
+            <description><![CDATA[The holiness of Holocaust victims and fallen IDF solders]]></description>
+            <link>https://www.israelnationalnews.com/flashes</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700922</guid>
+            <pubDate>Sun, 20 Dec 2026 08:20:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Goldknopf urges cabinet to honor draft deal after enforcement clause is dropped]]></title>
+            <description><![CDATA[Goldknopf urges cabinet to honor draft deal after enforcement clause is dropped]]></description>
+            <link>https://www.israelnationalnews.com/flashes</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700921</guid>
+            <pubDate>Sun, 20 Dec 2026 08:16:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Yair Golan calls right-wing protests "Netanyahu's intifada"]]></title>
+            <description><![CDATA[Yair Golan calls right-wing protests "Netanyahu's intifada"]]></description>
+            <link>https://www.israelnationalnews.com/flashes</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700920</guid>
+            <pubDate>Sun, 20 Dec 2026 08:01:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[American Jews will not be pushed out]]></title>
+            <description><![CDATA[American Jews will not be pushed out]]></description>
+            <link>https://www.israelnationalnews.com/flashes</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700919</guid>
+            <pubDate>Sun, 20 Dec 2026 07:49:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Hamas command in Turkey steps up efforts to direct attacks in Judea and Samaria]]></title>
+            <description><![CDATA[Hamas command in Turkey steps up efforts to direct attacks in Judea and Samaria]]></description>
+            <link>https://www.israelnationalnews.com/flashes</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700918</guid>
+            <pubDate>Sun, 20 Dec 2026 07:47:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[‘This is how they silence people’: Yigal Malka arrested over alleged threats]]></title>
-            <description><![CDATA[Officers from the Ariel police station arrested right-wing activist Yigal Malka at his home overnight on suspicion of making threats. In footage Malka posted, an officer tells him why he is being detained but does not describe the alleged threats.]]></description>
-            <link>https://www.israelnationalnews.com/news/439072</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439072</guid>
+            <description><![CDATA[‘This is how they silence people’: Yigal Malka arrested over alleged threats]]></description>
+            <link>https://www.israelnationalnews.com/flashes</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700917</guid>
             <pubDate>Sun, 20 Dec 2026 07:29:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[VP Vance--A flawed and unacceptable candidate for president]]></title>
+            <description><![CDATA[VP Vance--A flawed and unacceptable candidate for president]]></description>
+            <link>https://www.israelnationalnews.com/flashes</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700916</guid>
+            <pubDate>Sun, 20 Dec 2026 07:05:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Israel Gantz to step down as Yesha Council chairman after nearly three years]]></title>
-            <description><![CDATA[Gantz on the end of his term: “The major tasks are still ahead of us."]]></description>
-            <link>https://www.israelnationalnews.com/news/439070</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439070</guid>
+            <description><![CDATA[Israel Gantz to step down as Yesha Council chairman after nearly three years]]></description>
+            <link>https://www.israelnationalnews.com/flashes</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700915</guid>
             <pubDate>Sun, 20 Dec 2026 06:52:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA['Take it step by step': Women outperform men in IAF pilot course]]></title>
-            <description><![CDATA['Take it step by step': Women outperform men in IAF pilot course]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700914</guid>
-            <pubDate>Sun, 20 Dec 2026 06:42:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Cabinet drops freeze on arrests of haredi draft evaders at the last minute]]></title>
-            <description><![CDATA[In a blow to United Torah Judaism, the cabinet dropped a clause freezing arrests of haredi draft evaders after the attorney general objected. MK Rothman: "My haredi brothers, they sold you out."]]></description>
-            <link>https://www.israelnationalnews.com/news/439068</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439068</guid>
-            <pubDate>Sun, 20 Dec 2026 06:18:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Aliza Bloch tells Arutz Sheva half the country feels its home was taken away]]></title>
-            <description><![CDATA[Aliza Bloch tells Arutz Sheva half the country feels its home was taken away]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700912</guid>
-            <pubDate>Sun, 20 Dec 2026 05:23:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Avdija falls one assist short of triple-double in Portland's win over Charlotte]]></title>
-            <description><![CDATA[Deni Avdija and the Portland Trail Blazers defeated the Charlotte Hornets 119-108 in overtime on the road, improving their record to 17-11 this season.
-
-Avdija finished with 16 points, 12 rebounds, and nine assists. Ja Morant scored 31 points, while Toumani Camara added 23, including a game-tying three-pointer with 3.3 seconds left in regulation to force overtime.]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700911</guid>
-            <pubDate>Sun, 20 Dec 2026 04:59:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Syria and Nepal demand UN probe into deaths of peacekeepers]]></title>
-            <description><![CDATA[Syria and Nepal demand UN probe into deaths of peacekeepers]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700910</guid>
-            <pubDate>Sun, 20 Dec 2026 04:56:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Rubio highlights opportunities ahead of Eisenkot's US visit]]></title>
-            <description><![CDATA[Rubio highlights opportunities ahead of Eisenkot's US visit]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700909</guid>
-            <pubDate>Sun, 20 Dec 2026 04:26:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Report: Iran escalates attacks on commercial ships as talks stall]]></title>
-            <description><![CDATA[Report: Iran escalates attacks on commercial ships as talks stall]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700908</guid>
-            <pubDate>Sun, 20 Dec 2026 04:14:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Jordan executes three men convicted in deadly church attack]]></title>
-            <description><![CDATA[Jordan executes three men convicted in deadly church attack]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700907</guid>
-            <pubDate>Sun, 20 Dec 2026 03:44:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Incoming House leaders challenge Trump's arms sales to Israel]]></title>
-            <description><![CDATA[Incoming House leaders challenge Trump's arms sales to Israel]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700906</guid>
-            <pubDate>Sun, 20 Dec 2026 03:28:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Incoming Senate committee chair sets his sights on Iran war]]></title>
-            <description><![CDATA[Incoming Senate committee chair sets his sights on Iran war]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700905</guid>
-            <pubDate>Sun, 20 Dec 2026 02:39:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Watch: Vance confronts conservative critics amid 2028 speculation]]></title>
-            <description><![CDATA[Watch: Vance confronts conservative critics amid 2028 speculation]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700904</guid>
-            <pubDate>Sun, 20 Dec 2026 01:47:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Health Minister Ginzburg slams Netanyahu: He's sowing chaos in the country]]></title>
-            <description><![CDATA[Health Minister Eitan Ginzburg criticized opposition leader Benjamin Netanyahu following the riots during the anti-government protests.
-
-"What's happening in the streets is simply terrible. The opposition leader is sowing chaos in the country and whipping up the crowds to set the streets ablaze with violence. And why? Not over policies, plans, or decisions. Simply because he lost power and is no longer Prime Minister," he wrote on X.
-
-"People have the right to demonstrate, protest, and speak out against the government. In a democracy, that is both desirable and welcome. But what has happened to us as a society? How have racism and violence reared their ugly heads? This is neither Jewish nor Israeli. Stop the madness," Ginzburg added.]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700903</guid>
-            <pubDate>Sun, 20 Dec 2026 01:29:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Jordan to execute three men convicted in deadly church attack]]></title>
-            <description><![CDATA[Jordan is set to execute three men convicted of carrying out an October terrorist attack on a Greek Orthodox church that claimed the lives of nine people.]]></description>
-            <link>https://www.israelnationalnews.com/news/439060</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439060</guid>
-            <pubDate>Sun, 20 Dec 2026 01:08:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Police: Rioters set police car on fire in Tel Aviv]]></title>
-            <description><![CDATA[Police: Rioters set police car on fire in Tel Aviv]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700901</guid>
-            <pubDate>Sun, 20 Dec 2026 01:02:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Photojournalist suffers head injury from rock thrown by protesters in Tel Aviv]]></title>
-            <description><![CDATA[Ynet photojournalist Ido Erez suffered a head injury after being struck by a rock thrown by protesters during the riots in Tel Aviv.
-
-Erez was evacuated to Ichilov Hospital with bleeding from his head.]]></description>
-            <link>https://www.israelnationalnews.com/news/439018</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439018</guid>
-            <pubDate>Sun, 20 Dec 2026 00:33:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Train chaos: Yariv Levin sends urgent letter to Transportation Minister]]></title>
-            <description><![CDATA[Train chaos: Yariv Levin sends urgent letter to Transportation Minister]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700899</guid>
-            <pubDate>Sun, 20 Dec 2026 00:03:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Police: Rioting continues in Tel Aviv, police vehicles damaged]]></title>
-            <description><![CDATA[Police: Rioting continues in Tel Aviv, police vehicles damaged]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700898</guid>
-            <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Right-wing protests: 34 injured evacuated to hospitals, more than 20 arrested]]></title>
-            <description><![CDATA[Right-wing protests: 34 injured evacuated to hospitals, more than 20 arrested]]></description>
-            <link>https://www.israelnationalnews.com/news/439018</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439018</guid>
-            <pubDate>Sat, 19 Dec 2026 23:31:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Watch: Police officer throws child to ground during right-wing protest in Eilat]]></title>
-            <description><![CDATA[Footage from right-wing demonstration in Eilat shows a police officer throwing a child to the ground. No further details regarding the child's condition have been released.]]></description>
-            <link>https://www.israelnationalnews.com/news/439058</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439058</guid>
-            <pubDate>Sat, 19 Dec 2026 22:56:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Netanyahu to protesters: Don't raise a hand against police, document and share]]></title>
-            <description><![CDATA[Former Prime Minister Benjamin Netanyahu sharply criticized National Security Minister Yair Golan over what he described as police violence during demonstrations, urging protesters not to raise a hand against police officers.
-
-"Even when the police, under the orders of Minister of Internal Dictatorship Yair Golan, engage in unrestrained violence, do not raise a hand against police officers.
-
-"The fascist Yair Golan wants to turn the Israel Police into the Basij. He is responsible for the shocking scenes we witnessed this evening: The indiscriminate use of stun grenades, water cannons deployed with such force that they could blind protesters, violence against young children and the elderly, violence against MKs, violent arrests, and who knows what comes next.
-
-"When left-wing protesters blocked the Ayalon Highway during rush hour for years, we did not see such violence. Selective enforcement on super steroids.
-
-"And yet, I emphasize: Do not raise a hand against police officers. Film, document, and share. They will not silence us."]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700895</guid>
-            <pubDate>Sat, 19 Dec 2026 22:36:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Tiny Colorado shrew ends eight-decade US mammal discovery drought]]></title>
-            <description><![CDATA[Researchers identify first new US land mammal species in more than 80 years; the shrew weighs as little as 1.1 grams, and only nine specimens are known.]]></description>
-            <link>https://www.israelnationalnews.com/news/439055</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439055</guid>
-            <pubDate>Sat, 19 Dec 2026 22:09:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Rail service collapses under protest crowds]]></title>
-            <description><![CDATA[Rail service collapses under protest crowds]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700893</guid>
-            <pubDate>Sat, 19 Dec 2026 22:08:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The right must protest firmly - without tearing Israel apart]]></title>
-            <description><![CDATA[The right must protest firmly - without tearing Israel apart]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700892</guid>
-            <pubDate>Sat, 19 Dec 2026 21:58:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Giborei David Farm on alert over Friday night infiltration scare]]></title>
-            <description><![CDATA[Giborei David Farm on alert over Friday night infiltration scare]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700891</guid>
-            <pubDate>Sat, 19 Dec 2026 21:51:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Water cannon knocks Ben Gvir down at Kaplan protest]]></title>
-            <description><![CDATA[Water cannon knocks Ben Gvir down at Kaplan protest]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700890</guid>
-            <pubDate>Sat, 19 Dec 2026 21:37:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Eisenkot and UAE president discuss deeper ties in first call]]></title>
-            <description><![CDATA[Eisenkot and UAE president discuss deeper ties in first call]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700889</guid>
-            <pubDate>Sat, 19 Dec 2026 21:36:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Toldos Aharon Rebbe backs Meron room occupants]]></title>
-            <description><![CDATA[Toldos Aharon Rebbe backs Meron room occupants]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700888</guid>
-            <pubDate>Sat, 19 Dec 2026 21:32:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Strategic Adviser: 'What if the roles were reversed?']]></title>
-            <description><![CDATA[Strategic Adviser: 'What if the roles were reversed?']]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700887</guid>
-            <pubDate>Sat, 19 Dec 2026 21:15:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Amit Segal calls out Yair Golan over ‘siege’ double standard]]></title>
-            <description><![CDATA[Amit Segal calls out Yair Golan over ‘siege’ double standard]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700886</guid>
-            <pubDate>Sat, 19 Dec 2026 21:15:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Baby girl killed in Western Galilee crash]]></title>
-            <description><![CDATA[Baby girl killed in Western Galilee crash]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700885</guid>
-            <pubDate>Sat, 19 Dec 2026 21:08:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[IDF says Gaza strike targeted Hamas terrorist]]></title>
-            <description><![CDATA[IDF says Gaza strike targeted Hamas terrorist]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700884</guid>
-            <pubDate>Sat, 19 Dec 2026 21:05:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Yair Golan returns: Back to the days of Amona]]></title>
-            <description><![CDATA[Yair Golan returns: Back to the days of Amona]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700883</guid>
-            <pubDate>Sat, 19 Dec 2026 20:53:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[UAE deepens ties with Somaliland despite regional opposition]]></title>
-            <description><![CDATA[UAE deepens ties with Somaliland despite regional opposition]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700882</guid>
-            <pubDate>Sat, 19 Dec 2026 20:51:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Qatar pushes for US-Iran deal as Tehran says it can wait]]></title>
-            <description><![CDATA[Qatar pushes for US-Iran deal as Tehran says it can wait]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700881</guid>
-            <pubDate>Sat, 19 Dec 2026 20:42:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Google DeepMind researcher quits, warns AI is moving too fast]]></title>
-            <description><![CDATA[Google DeepMind researcher quits, warns AI is moving too fast]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700880</guid>
-            <pubDate>Sat, 19 Dec 2026 20:17:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Brooklyn sinkhole forces 30 people from their homes]]></title>
-            <description><![CDATA[Brooklyn sinkhole forces 30 people from their homes]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700879</guid>
-            <pubDate>Sat, 19 Dec 2026 20:07:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The cold, dark month of Tevet]]></title>
-            <description><![CDATA[The cold, dark month of Tevet]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_700878</guid>
-            <pubDate>Sat, 19 Dec 2026 19:55:00 GMT</pubDate>
         </item>
     </channel>
 </rss>

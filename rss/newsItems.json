@@ -1,29 +1,4 @@
 {
-  "flash_700842": {
-    "description": "Shin Bet special units, regional personnel, called up overnight as part of heightened security readiness following unusual alert.",
-    "link": "/news/439006",
-    "date": "Dec 19, 2026"
-  },
-  "flash_700874": {
-    "description": "Police kept protesters from approaching the Ra'am chairman Mahmoud Abbas' home in Maghar; one injured.",
-    "link": "/news/439037",
-    "date": "Dec 19, 2026"
-  },
-  "flash_700872": {
-    "description": "Chabad’s rabbinical court issues strongly-worded statement opposing haredi participation in the new government, warning that it puts lives at risk.",
-    "link": "/news/439033",
-    "date": "Dec 19, 2026"
-  },
-  "flash_700869": {
-    "description": "Finance Ministry opposes haredi service plan, says it won't meet IDF staffing needs, will bring 'double loss' for economy.'",
-    "link": "/news/439031",
-    "date": "Dec 19, 2026"
-  },
-  "flash_700861": {
-    "description": "Shmuel Shomron (Hizkiyahu) Artziel, an early student at Ramat Gan Yeshiva and son of Rabbi Yosef Artziel, dies of cancer at 50.",
-    "link": "/news/439025",
-    "date": "Dec 19, 2026"
-  },
   "flash_700894": {
     "description": "Researchers identify first new US land mammal species in more than 80 years; the shrew weighs as little as 1.1 grams, and only nine specimens are known.",
     "link": "/news/439055",
@@ -381,6 +356,81 @@
   },
   "flash_701072": {
     "description": "Knesset rejects 2 no-confidence bills submitted by opposition against the goverment",
+    "link": "/flashes",
+    "date": "Dec 21, 2026"
+  },
+  "flash_701118": {
+    "description": "Disturbing footage from Rotterdam shows children and soccer fans chanting antisemitic slogans as Feyenoord players applaud rather than intervene.",
+    "link": "/news/439230",
+    "date": "Dec 22, 2026"
+  },
+  "flash_701117": {
+    "description": "SpaceX successfully catches Starship's booster following latest launch, setting the stage for an unprecedented full recovery of an orbital launch system.",
+    "link": "/news/439229",
+    "date": "Dec 22, 2026"
+  },
+  "flash_701116": {
+    "description": "For the first time, Israel's Olympic and Paralympic delegations will wear matching uniforms featuring an original Israeli design at the 2028 Los Angeles Games.",
+    "link": "/news/439228",
+    "date": "Dec 22, 2026"
+  },
+  "flash_701115": {
+    "description": "Iranian media identifies Reza Shahrabi Farahani, the CEO of a chemical company, as one of the two people killed in Sunday's car explosion near Tehran.",
+    "link": "/news/439227",
+    "date": "Dec 22, 2026"
+  },
+  "flash_701114": {
+    "description": "The Saudi-led coalition announced that it had intercepted a ballistic missile launched by Yemen's Houthi rebels toward eastern Saudi Arabia.",
+    "link": "/flashes",
+    "date": "Dec 22, 2026"
+  },
+  "flash_701113": {
+    "description": "Speaking to reporters ahead of his meeting with Trump, the Prime Minister criticizes Netanyahu's handling of the transition and clarifies: \"I said up to 18 months to dismantle Hamas.\"",
+    "link": "/news/439226",
+    "date": "Dec 22, 2026"
+  },
+  "flash_701112": {
+    "description": "Iran's Islamic Revolutionary Guard Corps (IRGC) announced that it had used surface-to-surface missiles to strike the site of a Patriot missile system at Ali Al Salem Air Base in Kuwait. The IRGC claimed the attack was carried out in response to a violation of Iranian airspace and US military strikes against targets in the Jask area.\n\n\"Military aggression and any harm to Iran's interests will not go unanswered. Iran reserves the right to respond proportionately, without limiting its response to the geographical area in which the attack occurred,\" the statement read.\n\nThe IRGC further warned that any entity from which an attack against Iran is launched would be targeted in a military response.",
+    "link": "/flashes",
+    "date": "Dec 22, 2026"
+  },
+  "flash_701111": {
+    "description": "Prime Minister Gadi Eisenkot departed for the United States ahead of his meeting with President Donald Trump. The flight is expected to last 13 hours and 45 minutes. Upon landing in Florida, Eisenkot will hold a preparatory meeting with his advisers ahead of his arrival at Mar-a-Lago, scheduled for midnight Tuesday, Israel time.\n\nFollowing his meeting with Trump, the Prime Minister will brief reporters accompanying him on the visit. Eisenkot is expected to return to Israel on Wednesday at 5:00 p.m.",
+    "link": "/flashes",
+    "date": "Dec 22, 2026"
+  },
+  "flash_701110": {
+    "description": "Security forces launched searches following reports of possible gunfire near the Susiya military outpost in the Hebron Hills.\n\nAccording to initial reports, no injuries were reported. The circumstances of the incident are under investigation.",
+    "link": "/flashes",
+    "date": "Dec 22, 2026"
+  },
+  "flash_701108": {
+    "description": "Prime Minister Gadi Eisenkot spoke with Defense Minister Avigdor Liberman before departing for the United States, where he will meet with President Donald Trump.\n\nLiberman will serve as acting Prime Minister during the flight.",
+    "link": "/flashes",
+    "date": "Dec 22, 2026"
+  },
+  "flash_701107": {
+    "description": "Prime Minister Gadi Eisenkot is departing for Florida on his first diplomatic visit since taking office. Eisenkot will meet on Tuesday with US President Donald Trump at his Mar-a-Lago estate.\n\nBefore departing, Eisenkot said, \"My first trip to the United States to meet with the State of Israel's greatest friend, President Trump. We will discuss Israel's national security, regional relations, and the importance of joint US-Israeli efforts to advance our shared interests and strengthen Israel's security.\"\n\nRead more",
+    "link": "/flashes",
+    "date": "Dec 22, 2026"
+  },
+  "flash_701106": {
+    "description": "MK Elyasaf Peretz was the only speaker who did not back the draft exemption plan. The Finance Minister supported it despite opposition from her Budget Department.",
+    "link": "/news/439224",
+    "date": "Dec 22, 2026"
+  },
+  "flash_701105": {
+    "description": "The Kuwaiti military announced that the country's air defense systems are working to intercept missiles and drones launched toward its territory.",
+    "link": "/flashes",
+    "date": "Dec 21, 2026"
+  },
+  "flash_701104": {
+    "description": "Meta's personal assistant may use your conversations to improve its AI models. A simple change to your settings allows you to opt out.",
+    "link": "/news/439223",
+    "date": "Dec 21, 2026"
+  },
+  "flash_701103": {
+    "description": "Dozens of anti-government protesters blocked Yoseftal Road in Holon, causing traffic disruptions in the area.",
     "link": "/flashes",
     "date": "Dec 21, 2026"
   }

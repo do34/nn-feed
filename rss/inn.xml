@@ -4,21 +4,256 @@
         <description><![CDATA[Latest news flashes from Israel National News]]></description>
         <link>https://www.israelnationalnews.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 28 Dec 2026 00:38:51 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 07:46:52 GMT</lastBuildDate>
         <atom:link href="https://raw.githubusercontent.com/do34/nn-feed/rss-updates/rss/inn.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 28 Dec 2026 00:38:51 GMT</pubDate>
+        <pubDate>Mon, 28 Dec 2026 07:46:52 GMT</pubDate>
         <language><![CDATA[en-us]]></language>
         <ttl>60</ttl>
         <item>
+            <title><![CDATA[Live: Heated hearing in the National Security Committee]]></title>
+            <description><![CDATA[The chair removed most right-wing representatives from a hearing on violence and vandalism surrounding the protests.]]></description>
+            <link>https://www.israelnationalnews.com/news/439754</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439754</guid>
+            <pubDate>Mon, 28 Dec 2026 07:45:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Eurovision 2027: Israel requires Hebrew lyrics, allows AI-assisted vocal recording]]></title>
+            <description><![CDATA[Songwriters must include at least four sentences in Hebrew, may use AI to help record the vocals.]]></description>
+            <link>https://www.israelnationalnews.com/news/439753</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439753</guid>
+            <pubDate>Mon, 28 Dec 2026 07:43:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Herzog reveals hurdle to agreement with Netanyahu]]></title>
+            <description><![CDATA[President Isaac Herzog says former Prime Minister Benjamin Netanyahu took six months to respond to his mediation proposal, talks remain on hold, Kan Reshet Bet reports.]]></description>
+            <link>https://www.israelnationalnews.com/news/439752</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439752</guid>
+            <pubDate>Mon, 28 Dec 2026 07:37:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Trump: US struck military targets in Cuba]]></title>
+            <description><![CDATA[Trump said the strikes on military facilities at Havana's port destroyed Cuba's offensive weapons systems.]]></description>
+            <link>https://www.israelnationalnews.com/news/439751</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439751</guid>
+            <pubDate>Mon, 28 Dec 2026 07:35:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[One injured in rock attack on Route 60]]></title>
+            <description><![CDATA[Large security force responds to reports of attack on residents, medics treat victim for head injury.]]></description>
+            <link>https://www.israelnationalnews.com/news/439750</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439750</guid>
+            <pubDate>Mon, 28 Dec 2026 07:28:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Three students in same grade diagnosed with cancer]]></title>
+            <description><![CDATA[Health Ministry to assess whether three cancer diagnoses in same grade at a Herzliya elementary school are unusual.]]></description>
+            <link>https://www.israelnationalnews.com/news/439749</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439749</guid>
+            <pubDate>Mon, 28 Dec 2026 07:19:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Young Israelis on the right refuse to stay silent]]></title>
+            <description><![CDATA[In an Arutz Sheva video column, Dr. Chana Katan asks what the treatment of protesters says about Israeli democracy.]]></description>
+            <link>https://www.israelnationalnews.com/news/439748</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439748</guid>
+            <pubDate>Mon, 28 Dec 2026 07:13:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Kollel students enlist in special IDF program]]></title>
+            <description><![CDATA[Once classified as draft evaders, the first group of kollel students in the program is now taking up its duties.]]></description>
+            <link>https://www.israelnationalnews.com/news/439747</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439747</guid>
+            <pubDate>Mon, 28 Dec 2026 06:54:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Father seeks to honor daughter after Swiss Alps tragedy]]></title>
+            <description><![CDATA[Nearly a year after his 15-year-old daughter Charlotte died in a fire at Switzerland’s Crans-Montana ski resort, Michael Niddam announced the creation of a foundation in her memory.]]></description>
+            <link>https://www.israelnationalnews.com/news/439746</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439746</guid>
+            <pubDate>Mon, 28 Dec 2026 06:36:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Probe reopened Into death at Hasharon Prison]]></title>
+            <description><![CDATA[Family says it warned of Yosef Haim Ben David’s sharp decline before his death. Prosecutors agreed to reopen the inquiry.]]></description>
+            <link>https://www.israelnationalnews.com/news/439745</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439745</guid>
+            <pubDate>Mon, 28 Dec 2026 06:30:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[IDF kills two Hamas commanders in Gaza strikes]]></title>
+            <description><![CDATA[Gaza strikes take out Hamas terrorist, Islamic Jihad operative, along with two Hamas commanders.]]></description>
+            <link>https://www.israelnationalnews.com/news/439744</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439744</guid>
+            <pubDate>Mon, 28 Dec 2026 06:22:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Entrepreneur warns Israel's real estate bubble will burst]]></title>
+            <description><![CDATA[Entrepreneur Uri Soglowek says developers’ financing deals mask falling prices, warns of the fallout from the real estate crisis.]]></description>
+            <link>https://www.israelnationalnews.com/news/439743</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439743</guid>
+            <pubDate>Mon, 28 Dec 2026 06:11:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Hapoel Jerusalem extends historic win streak to 22]]></title>
+            <description><![CDATA[Hapoel Jerusalem survived a 14-0 Kiryat Ata run to win 92-71 and extend an unprecedented winning streak.]]></description>
+            <link>https://www.israelnationalnews.com/news/439742</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439742</guid>
+            <pubDate>Mon, 28 Dec 2026 05:58:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Yair Golan clashes with Shin Bet chief David Zini over protest violence]]></title>
+            <description><![CDATA[Officials back financial measures against rioters at PM Gadi Eisenkot's meeting; disagreement erupts between Minister Yair Golan and Shin Bet chief Zini.]]></description>
+            <link>https://www.israelnationalnews.com/news/439741</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439741</guid>
+            <pubDate>Mon, 28 Dec 2026 05:55:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Arutz Sheva In Lebanon: From Simchat Torah with the Rebbe tothe front lines]]></title>
+            <description><![CDATA[In Lebanon, Netzah Yehuda soldiers discuss their path from haredi homes to combat, family support, and the next generation.]]></description>
+            <link>https://www.israelnationalnews.com/news/439740</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439740</guid>
+            <pubDate>Mon, 28 Dec 2026 05:42:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The mere sight of a Jew]]></title>
+            <description><![CDATA[How is it that thirty-three years after the signing of the Oslo accords, the mere sight of a Jew inspires Palestinian Arabs to commit murder? Op-ed.]]></description>
+            <link>https://www.israelnationalnews.com/news/439739</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439739</guid>
+            <pubDate>Mon, 28 Dec 2026 05:39:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[80-year-old woman dies in northern Israel house fire]]></title>
+            <description><![CDATA[A woman died in a house fire in the Zevulun Regional Council. Another woman, 60, was critically injured in a fire in Dimona.]]></description>
+            <link>https://www.israelnationalnews.com/news/439738</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439738</guid>
+            <pubDate>Mon, 28 Dec 2026 05:36:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[They wanted Netanyahu gone. They got a national awakening instead.]]></title>
+            <description><![CDATA[The greatest irony of the global political left, including Israel's, is that In the name of “enlightened" and “progressive" values, it increasingly strips people of the freedoms it claims to champion. The anti-Eisenkot protests show that the people have awakened to this contradiction. Opinion.]]></description>
+            <link>https://www.israelnationalnews.com/news/439737</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439737</guid>
+            <pubDate>Mon, 28 Dec 2026 05:01:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Podcast: Should you use savings to eliminate high-interest debt?]]></title>
+            <description><![CDATA[Breaking free from high-interest debt takes more than paying it off. Discover how to use savings wisely and prevent debt from returning.]]></description>
+            <link>https://www.israelnationalnews.com/news/439735</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439735</guid>
+            <pubDate>Mon, 28 Dec 2026 05:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Maritime security center warns of further attacks in Hormuz]]></title>
+            <description><![CDATA[The Joint Maritime Information Center warns that further tanker attacks in the Strait of Hormuz are highly likely, maintaining its severe threat level.]]></description>
+            <link>https://www.israelnationalnews.com/news/439736</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439736</guid>
+            <pubDate>Mon, 28 Dec 2026 04:57:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Avdija scores 13 points, commits seven turnovers in Portland’s fourth straight loss]]></title>
+            <description><![CDATA[Deni Avdija and the Portland Trail Blazers suffered their fourth consecutive NBA loss, falling 104-97 on the road to the Detroit Pistons.
+
+The Israeli forward finished with 13 points, nine rebounds and five assists, but also committed seven turnovers.]]></description>
+            <link>https://www.israelnationalnews.com/flashes</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_701713</guid>
+            <pubDate>Mon, 28 Dec 2026 04:52:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Saudi Arabia: We intercepted three drones launched by the Houthis]]></title>
+            <description><![CDATA[Saudi Arabia announced that it intercepted two drones launched overnight by Yemen's Houthi rebels toward the western part of the kingdom and a third drone targeting the Riyadh area.]]></description>
+            <link>https://www.israelnationalnews.com/flashes</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_701712</guid>
+            <pubDate>Mon, 28 Dec 2026 04:42:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Israel killed Hezbollah's Chief of Staff, now Lebanon must decide who controls the guns]]></title>
+            <description><![CDATA[Who has the authority to make decisions of war and peace in Lebanon? Its government or a terror organization with an independent army? Israel is not part of that internal crisis. Op-ed.]]></description>
+            <link>https://www.israelnationalnews.com/news/439734</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439734</guid>
+            <pubDate>Mon, 28 Dec 2026 04:41:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Indian journalist calls out Al Jazeera's double standards]]></title>
+            <description><![CDATA[NDTV journalist Aditya Raj Kaul discusses Pakistan's ban on Al Jazeera, questioning its relationship with Qatar and accusing the network of biased coverage.]]></description>
+            <link>https://www.israelnationalnews.com/news/439733</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439733</guid>
+            <pubDate>Mon, 28 Dec 2026 04:23:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Seven injured in shooting at Sikh temple in California, one suspect arrested]]></title>
+            <description><![CDATA[Seven people were injured in a shooting at a Sikh temple in California, Fox News reported. The extent of their injuries remains unknown.
+
+Police have arrested one suspect and are investigating whether a second suspect was involved and remains at large. The motive for the shooting is currently unclear.]]></description>
+            <link>https://www.israelnationalnews.com/flashes</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_701709</guid>
+            <pubDate>Mon, 28 Dec 2026 04:01:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Araghchi reverses course on Iran's nuclear weapons fatwa]]></title>
+            <description><![CDATA[Iranian Foreign Minister Abbas Araghchi claims the religious ban on nuclear weapons remains in effect, contradicting remarks he made earlier this month.]]></description>
+            <link>https://www.israelnationalnews.com/news/439732</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439732</guid>
+            <pubDate>Mon, 28 Dec 2026 03:55:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Billboards across Spain fight antisemitism after soccer abuse]]></title>
+            <description><![CDATA[Jewish advocacy group JewBelong launches a billboard campaign across Spain, rallying behind Israeli soccer player Orian Goren after antisemitic abuse.]]></description>
+            <link>https://www.israelnationalnews.com/news/439731</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439731</guid>
+            <pubDate>Mon, 28 Dec 2026 03:29:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Iran plans to devote nearly 13% of budget to military spending]]></title>
+            <description><![CDATA[Iran plans to allocate nearly 13% of its public budget to military spending next year as Trump warns Tehran against renewed nuclear activity.]]></description>
+            <link>https://www.israelnationalnews.com/news/439730</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439730</guid>
+            <pubDate>Mon, 28 Dec 2026 03:08:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Trump refuses to sign chip export bill but lets it become law]]></title>
+            <description><![CDATA[Trump refuses to sign legislation targeting computer chip smuggling but will allow it to become law, warning of damage to US-China ties and American farmers.]]></description>
+            <link>https://www.israelnationalnews.com/news/439729</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439729</guid>
+            <pubDate>Mon, 28 Dec 2026 02:54:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Police officer and soldier injured, seven arrested in Modi'in Illit riots]]></title>
+            <description><![CDATA[The arrest of suspects accused of throwing objects at buses sparks riots and rock-throwing at security forces. Seven suspects arrested.]]></description>
+            <link>https://www.israelnationalnews.com/news/439728</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439728</guid>
+            <pubDate>Mon, 28 Dec 2026 02:17:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Lebanese journalist: Dahieh blast occurred in warehouse containing lithium batteries]]></title>
+            <description><![CDATA[Lebanese journalist: Dahieh blast occurred in warehouse containing lithium batteries]]></description>
+            <link>https://www.israelnationalnews.com/flashes</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_701703</guid>
+            <pubDate>Mon, 28 Dec 2026 01:45:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Houthis claim four new operations against Saudi Arabia]]></title>
+            <description><![CDATA[Houthis claim four new operations against Saudi Arabia]]></description>
+            <link>https://www.israelnationalnews.com/flashes</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_701702</guid>
+            <pubDate>Mon, 28 Dec 2026 01:14:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Lebanese official: Preliminary probe rules out assassination attempt in Dahieh]]></title>
+            <description><![CDATA[Lebanese official: Preliminary probe rules out assassination attempt in Dahieh]]></description>
+            <link>https://www.israelnationalnews.com/flashes</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_701701</guid>
+            <pubDate>Mon, 28 Dec 2026 00:46:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Tamar Steinberg and Artem Dolgopyat named Israel's Olympic athletes of the year]]></title>
-            <description><![CDATA[The Olympic Committee of Israel names Tamar Steinberg and Artem Dolgopyat its 2026 athletes of the year, with Shahar Zubari and Ayelet Zussman earning coaching honors.]]></description>
-            <link>https://www.israelnationalnews.com/news/439725</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439725</guid>
+            <description><![CDATA[Tamar Steinberg and Artem Dolgopyat named Israel's Olympic athletes of the year]]></description>
+            <link>https://www.israelnationalnews.com/flashes</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_701700</guid>
             <pubDate>Mon, 28 Dec 2026 00:10:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Military official: No Israeli strike in the Beirut area]]></title>
-            <description><![CDATA[A military official told Channel 12 News that the IDF did not carry out a strike in the Beirut area, contrary to Lebanese reports of an Israeli strike in the capital’s Dahieh suburb.]]></description>
+            <description><![CDATA[Military official: No Israeli strike in the Beirut area]]></description>
             <link>https://www.israelnationalnews.com/flashes</link>
             <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_701699</guid>
             <pubDate>Sun, 27 Dec 2026 23:47:00 GMT</pubDate>
@@ -32,264 +267,31 @@
         </item>
         <item>
             <title><![CDATA[Reservists' groups meet with head of committee on military service arrangements]]></title>
-            <description><![CDATA[Representatives of reservists' organizations met Sunday night with Maj. Gen. (res.) Eliezer Shkedi, who heads the committee tasked with drafting new military service arrangements.]]></description>
+            <description><![CDATA[Reservists' groups meet with head of committee on military service arrangements]]></description>
             <link>https://www.israelnationalnews.com/flashes</link>
             <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_701697</guid>
             <pubDate>Sun, 27 Dec 2026 23:37:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Iran denounces Israeli strike that eliminated Hezbollah commander]]></title>
-            <description><![CDATA[Iran condemns the Israeli strike that eliminated Hezbollah chief of staff Bilal Abu Issa as the terrorist organization warns of “serious repercussions".]]></description>
-            <link>https://www.israelnationalnews.com/news/439724</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439724</guid>
+            <description><![CDATA[Iran denounces Israeli strike that eliminated Hezbollah commander]]></description>
+            <link>https://www.israelnationalnews.com/flashes</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_701696</guid>
             <pubDate>Sun, 27 Dec 2026 23:13:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Police chief on protest violence: This is unlike anything we've seen before]]></title>
-            <description><![CDATA[Israel's Police Commissioner, who attended a discussion on protest violence at the Kirya on Sunday evening, said, "This is unlike anything we've seen before."]]></description>
+            <description><![CDATA[Police chief on protest violence: This is unlike anything we've seen before]]></description>
             <link>https://www.israelnationalnews.com/flashes</link>
             <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_701695</guid>
             <pubDate>Sun, 27 Dec 2026 22:52:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Concert tragedy in Cameroon claims at least 21 lives]]></title>
-            <description><![CDATA[At least 21 people killed and 31 injured in a stampede ahead of French rapper Tiakola's concert in Cameroon, prompting him to cancel his African tour.]]></description>
-            <link>https://www.israelnationalnews.com/news/439723</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439723</guid>
+            <description><![CDATA[Concert tragedy in Cameroon claims at least 21 lives]]></description>
+            <link>https://www.israelnationalnews.com/flashes</link>
+            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_701694</guid>
             <pubDate>Sun, 27 Dec 2026 22:09:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The blessing of Judah]]></title>
-            <description><![CDATA[Commentators weigh in on the meaning of the blessing Jacob gave to Judah.]]></description>
-            <link>https://www.israelnationalnews.com/news/439722</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439722</guid>
-            <pubDate>Sun, 27 Dec 2026 21:57:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Eisenkot orders establishment of inter-ministerial team to combat violence and incitement]]></title>
-            <description><![CDATA[Prime Minister Gadi Eisenkot on Sunday evening held a domestic security assessment led by the National Security Council (NSC), at the Kirya in Tel Aviv.
-
-The Prime Minister instructed that an inter-ministerial team be established to address violence and incitement, led by Deputy Prime Minister Yoram Cohen.]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_701692</guid>
-            <pubDate>Sun, 27 Dec 2026 21:41:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[How to beat The Hague at its own game, Lawfare]]></title>
-            <description><![CDATA[By convicting Myanmar of genocide the ICJ signalled it will be gunning for Israel. Opinion.]]></description>
-            <link>https://www.israelnationalnews.com/news/439721</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439721</guid>
-            <pubDate>Sun, 27 Dec 2026 21:33:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Iran refuses to give up its enriched uranium]]></title>
-            <description><![CDATA[Iran’s atomic energy chief says Israeli and US strikes did not slow the country’s nuclear activities.]]></description>
-            <link>https://www.israelnationalnews.com/news/439719</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439719</guid>
-            <pubDate>Sun, 27 Dec 2026 21:04:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Trump tells Fox News he asked Eisenkot to normalize ties with Syria]]></title>
-            <description><![CDATA[Read more]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_701689</guid>
-            <pubDate>Sun, 27 Dec 2026 20:51:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Replacing table salt with a lower-sodium substitute can help lower blood pressure]]></title>
-            <description><![CDATA[The American Heart Association says replacing table salt with a lower-sodium substitute can help lower blood pressure. Despite the health benefits, few people use it, and it can pose health risks for some.]]></description>
-            <link>https://www.israelnationalnews.com/news/439718</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439718</guid>
-            <pubDate>Sun, 27 Dec 2026 20:47:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Tefilah: Rabbi Akiva's prayer]]></title>
-            <description><![CDATA[When Rabbi Akiva prayed alone - and when he prayed in a congregation. What was the difference - and why?]]></description>
-            <link>https://www.israelnationalnews.com/news/439717</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439717</guid>
-            <pubDate>Sun, 27 Dec 2026 20:46:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Weekly Tanya video/lecture: The Holy Epistle]]></title>
-            <description><![CDATA[The Tanya compacts four millennia of Jewish wisdom to answer the great personal and existential questions of life. It has revolutionized the way we think about G -d the human soul, the world and our place in it.]]></description>
-            <link>https://www.israelnationalnews.com/news/439716</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439716</guid>
-            <pubDate>Sun, 27 Dec 2026 20:39:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[A bachelor sets out to change the world of matchmaking]]></title>
-            <description><![CDATA[Yossi Vorotseransky turned his own struggles into a project that brings together matchmakers, singles, and AI.]]></description>
-            <link>https://www.israelnationalnews.com/news/439715</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439715</guid>
-            <pubDate>Sun, 27 Dec 2026 20:36:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Smotrich: 'This government can be ousted tomorrow']]></title>
-            <description><![CDATA[The Religious Zionism chief warns of another disengagement and urges a no-confidence vote for a unity government without elections.]]></description>
-            <link>https://www.israelnationalnews.com/news/439714</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439714</guid>
-            <pubDate>Sun, 27 Dec 2026 20:29:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Synagogue officials deny reports of protest against Matan Kahana]]></title>
-            <description><![CDATA[Beit Gamliel synagogue officials deny a Shabbat protest against Knesset Speaker Matan Kahana, calling the account false.]]></description>
-            <link>https://www.israelnationalnews.com/news/439713</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439713</guid>
-            <pubDate>Sun, 27 Dec 2026 19:59:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Official Iranian media confirms: US sent request for direct talks, message was ignored]]></title>
-            <description><![CDATA[Iran's Fars News Agency, which is affiliated with the Islamic Revolutionary Guard Corps (IRGC), confirmed that Washington had sent a letter to Tehran approximately three weeks ago through three intermediaries. According to Fars, the Americans included a WhatsApp number in the message to enable Iranian officials to establish direct contact with their US counterparts. The agency claimed that Tehran ignored the proposal.]]></description>
-            <link>https://www.israelnationalnews.com/news/439706</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439706</guid>
-            <pubDate>Sun, 27 Dec 2026 19:45:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Yesha Council leader urges Eisenkot to repeal the Oslo Accords]]></title>
-            <description><![CDATA[Israel Ganz urged the prime minister to allow Israeli settlement in Areas A and B for security reasons.]]></description>
-            <link>https://www.israelnationalnews.com/news/439712</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439712</guid>
-            <pubDate>Sun, 27 Dec 2026 19:34:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Shas Leader: 'Netanyahu is in personal distress']]></title>
-            <description><![CDATA[The Shas chairman was allegedly recorded criticizing Netanyahu. His office says the remarks run counter to his position.]]></description>
-            <link>https://www.israelnationalnews.com/news/439711</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439711</guid>
-            <pubDate>Sun, 27 Dec 2026 19:17:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Report: Ministers set to classify violence against Arabs as 'Jewish terrorism']]></title>
-            <description><![CDATA[Kan News reports that ministers are expected to define anti-Arab violence as 'Jewish terrorism' and seek the Shin Bet's involvement in monitoring it.]]></description>
-            <link>https://www.israelnationalnews.com/news/439710</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439710</guid>
-            <pubDate>Sun, 27 Dec 2026 19:12:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Leaked recording explains lack of IDF deserter arrests]]></title>
-            <description><![CDATA[A haredi deserter asked why thousands aren't arrested. Military Police hinted at orders from above but wouldn't elaborate.]]></description>
-            <link>https://www.israelnationalnews.com/news/439709</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439709</guid>
-            <pubDate>Sun, 27 Dec 2026 19:11:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[How a terrorist's release was blocked in the hostage deal]]></title>
-            <description><![CDATA[Former Minister Strock vowed to work to keep the terrorist who assaulted female guards off the hostage deal's release list and asked for secrecy.]]></description>
-            <link>https://www.israelnationalnews.com/news/439708</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439708</guid>
-            <pubDate>Sun, 27 Dec 2026 18:59:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[I like bagels, too!]]></title>
-            <description><![CDATA[Civilization and its malcontents. Op-ed.]]></description>
-            <link>https://www.israelnationalnews.com/news/439707</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439707</guid>
-            <pubDate>Sun, 27 Dec 2026 18:32:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Report: US sent Iran a letter urging direct talks 'within days' to avert war]]></title>
-            <description><![CDATA[Axios and Channel 12 report that Vance and Bessent sent Iran a letter urging direct negotiations within days to prevent renewed hostilities.]]></description>
-            <link>https://www.israelnationalnews.com/news/439706</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439706</guid>
-            <pubDate>Sun, 27 Dec 2026 18:28:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Secret report finds flaws in US war planning for Iran]]></title>
-            <description><![CDATA[A secret study commissioned by the US Air Force faults planning for the war in Iran and warns of a future conflict with China.]]></description>
-            <link>https://www.israelnationalnews.com/news/439705</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439705</guid>
-            <pubDate>Sun, 27 Dec 2026 18:27:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Why is there no cost to Israel Arab citizens who don't accept the Jewish democratic state?]]></title>
-            <description><![CDATA[It is important to read/listen to what the Arab leadership says in the Knesset and to the media versus what they say to their own followers. The current Arab political voices are loudly and clearly against the State of Israel. Op-ed.]]></description>
-            <link>https://www.israelnationalnews.com/news/439704</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439704</guid>
-            <pubDate>Sun, 27 Dec 2026 18:10:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[A child of Hebron’s settlement struggle tells her story]]></title>
-            <description><![CDATA[Rabbi Levinger’s daughter made a film about the courage and lasting scars of the women and children who entered Beit Hadassah.]]></description>
-            <link>https://www.israelnationalnews.com/news/439703</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439703</guid>
-            <pubDate>Sun, 27 Dec 2026 18:09:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Watch: How Israel killed Hezbollah’s Chief of Staff in Lebanon]]></title>
-            <description><![CDATA[An Air Force officer explains how intelligence revealed an opening for the targeted strike that killed Hezbollah’s chief of staff last night.]]></description>
-            <link>https://www.israelnationalnews.com/news/439702</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/news/439702</guid>
-            <pubDate>Sun, 27 Dec 2026 18:05:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Trump moves to ban US money transfers to Somalia over fraud, terror concerns]]></title>
-            <description><![CDATA[Trump moves to ban US money transfers to Somalia over fraud, terror concerns]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_701670</guid>
-            <pubDate>Sun, 27 Dec 2026 17:53:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Otzma Yehudit MK calls for Tayibe mayor's removal]]></title>
-            <description><![CDATA[Otzma Yehudit MK calls for Tayibe mayor's removal]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_701669</guid>
-            <pubDate>Sun, 27 Dec 2026 17:51:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Yakir Yerushalayim honoree Chana Tal dies at 100]]></title>
-            <description><![CDATA[Yakir Yerushalayim honoree Chana Tal dies at 100]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_701668</guid>
-            <pubDate>Sun, 27 Dec 2026 17:31:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Terror victim opposes Tibi’s appointment as health chair]]></title>
-            <description><![CDATA[Terror victim opposes Tibi’s appointment as health chair]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_701667</guid>
-            <pubDate>Sun, 27 Dec 2026 17:22:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Reality TV star Erez Isakov takes up wearing tefillin]]></title>
-            <description><![CDATA[Reality TV star Erez Isakov takes up wearing tefillin]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_701666</guid>
-            <pubDate>Sun, 27 Dec 2026 17:14:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Suspect in assault on police had prior convictions]]></title>
-            <description><![CDATA[Suspect in assault on police had prior convictions]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_701665</guid>
-            <pubDate>Sun, 27 Dec 2026 17:11:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Chief rabbi puts Argentine plant’s meat imports on hold]]></title>
-            <description><![CDATA[Chief rabbi puts Argentine plant’s meat imports on hold]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_701664</guid>
-            <pubDate>Sun, 27 Dec 2026 17:05:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Smotrich takes a jab at Liberman with an old tweet]]></title>
-            <description><![CDATA[Smotrich takes a jab at Liberman with an old tweet]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_701663</guid>
-            <pubDate>Sun, 27 Dec 2026 16:59:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Daniel Hagari appointed Israel's national spokesperson]]></title>
-            <description><![CDATA[Daniel Hagari appointed Israel's national spokesperson]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_701662</guid>
-            <pubDate>Sun, 27 Dec 2026 16:58:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Chef Assaf Granit parts ways with El Al]]></title>
-            <description><![CDATA[Chef Assaf Granit parts ways with El Al]]></description>
-            <link>https://www.israelnationalnews.com/flashes</link>
-            <guid isPermaLink="false">https://www.israelnationalnews.com/flashes#flash_701661</guid>
-            <pubDate>Sun, 27 Dec 2026 16:57:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
